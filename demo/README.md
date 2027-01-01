@@ -82,7 +82,9 @@
 | 11 许可与页脚导航 | `.licensebox .collapsible-block-link`、`.footer-wikiwalk-nav`、页脚 `.options`、`#license-area`、`#page-info` |
 | 站点外壳（页眉 + 侧栏） | `#header h1/h2`、搜索框、`#login-status`、`.printuser img.small`、`#top-bar` 下拉菜单、`.ios-cache-issue-notification`；`#side-bar .side-block`（含 `.media`/`.resources`）、`.heading`、`.menu-item`（`.small`/`.inactive`/`.sub-text`/图标）、`.side-area`、折叠区块、`.close-menu` |
 
-移动端：把 DW 设备栏或浏览器宽度调整到 ≤767px 可测试移动端顶栏与侧栏抽屉；点击「≡」打开侧栏（使用 `#side-bar:target`），点击遮罩关闭。部分只在 Wikidot 真实模块中出现、本地无法单独渲染的上下文（如跨文档 `#interwiki` iframe 内部）无法在单页中完全复现，但对应样式规则都保留在 `sigma10.css` 中。
+移动端：把 DW 设备栏或浏览器宽度调整到 ≤767px 可测试移动端顶栏与侧栏抽屉；点击「≡」打开侧栏（使用 `#side-bar:target`），点击遮罩关闭。
+
+> **移动端侧栏（第 24 节，≤767px 单独生效）**：桌面端侧栏定位已收进 `@media (min-width: 768px)`，移动端恢复 Sigma-10 的 `#side-bar:target` off-canvas 抽屉（`left:-25rem` 收起、`:target` 时 `left:0`），修复了之前因无条件覆盖 `left` 导致的默认展开、收起按钮失效。抽屉容器改用与页面相同的**不透明宣纸背景**，侧栏各框内透明以透出这层页面背景（不再透出正文文字）；同时固定视口高度（`100dvh`）、`box-sizing: border-box` 并允许内部上下滚动，解决内容超出屏幕的问题。桌面端侧栏的透明 / 磨砂与定位不受影响。部分只在 Wikidot 真实模块中出现、本地无法单独渲染的上下文（如跨文档 `#interwiki` iframe 内部）无法在单页中完全复现，但对应样式规则都保留在 `sigma10.css` 中。
 
 ## 自检结果（已实际运行）
 
