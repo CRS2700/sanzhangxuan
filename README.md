@@ -2,6 +2,8 @@
 
 Source repository structure follows [`scpwiki/sigma`](https://github.com/scpwiki/sigma). 本仓库在 Sigma-10 的基础上进行 Site-CN-615 “三丈宣”本地化改造：宣纸底纹、朱砂色边框、磨砂透明框、仿宋正文字体、等线边栏字体和 24 种中文字体样例等。
 
+> **本仓库为 Private，不公开发布。** 推送到 `main` 只会运行 `.github/workflows/build.yaml` 做构建校验，不会部署到 GitHub Pages。
+
 ## 仓库结构
 
 ```
@@ -10,7 +12,7 @@ build.sh                   # 复制 fonts/images、压缩 sigma.css、包含 dem
 fonts/                     # Sans Normalcy、RedactRect、ITC Bauhaus Demi
 images/                    # 宣纸底纹、徽记、头像、面板/警告底图、Sigma 默认图
 demo/                      # 可在浏览器直接打开的 Sigma-10 全模块测试页
-.github/workflows/deploy.yaml  # push main 自动构建并发布到 GitHub Pages
+.github/workflows/build.yaml   # push main 自动构建校验（不发布 Pages）
 package.json / package-lock.json
 ```
 
@@ -25,27 +27,17 @@ npm run build
 
 不构建也可以直接打开 `demo/index.html` 查看本地交互测试页（它使用 `demo/` 内部的本地 CSS 与资源）。
 
-## GitHub Pages
-
-推送到 `main` 后，GitHub Actions 自动部署；Pages 源使用 GitHub Actions。部署后：
-
-- 测试页：https://crs2700.github.io/sanzhangxuan/demo/
-- 压缩 CSS：https://crs2700.github.io/sanzhangxuan/css/sigma.min.css
-- 完整 CSS：https://crs2700.github.io/sanzhangxuan/css/sigma.css
-
 ## 在 Wikidot / SCP Wiki 使用
 
-在站点的 `theme:site` 或 `component:theme` 页面中只放一个加载器：
+将构建后的 `dist/css/sigma.min.css`（连同 `fonts/`、`images/`）部署到自己的可访问静态地址后，在站点的 `theme:site` 或 `component:theme` 页面中放加载器：
 
 ```text
 [[code type="css"]]
-@import url("https://crs2700.github.io/sanzhangxuan/css/sigma.min.css");
+@import url("https://你的静态地址/css/sigma.min.css");
 [[/code]]
 ```
 
-然后把主题设置中的 External URL 指向该页面的 code 视图（例如 `https://你的站点.wdfiles.com/local--code/theme:site/1`），或在页面自己的 CSS 中 `@import`。
-
-CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径；部署在 GitHub Pages 的 `css/` 目录下时可正常解析，不依赖 `cdn.scpwiki.com`。
+CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径；部署在静态站的 `css/` 目录下时可正常解析。
 
 ## 说明
 
