@@ -1978,12 +1978,31 @@ div#container-wrap {
 	font-weight: var(--szx-sidebar-weight);
 	font-size: 0.92em;
 }
-/* 桌面端侧栏定位；移动端沿用 Sigma-10 的 off-canvas 机制（收起 left:-25rem，:target 展开） */
+/* 桌面端：方案 4 —— 侧栏参与页面高度（2027-01-02 确认）
+   - #side-bar 改为 float，让 #content-wrap 的 flow-root 能包含它，
+     页面高度包含超长侧栏，页脚也随之排到侧栏结束之后。
+   - 纸纹在桌面端改为 scroll 平铺（auto 100vh、repeat），随页面滚动
+     一直铺到侧栏底部；手机端保持原来的 fixed cover，off-canvas 抽屉不变。 */
 @media (min-width: 768px) {
 	#side-bar {
-		top: 0.6rem;
-		left: 1.25rem;
+		position: relative;
+		float: left;
+		top: auto;
+		left: auto;
 		width: 13.75rem;
+		margin: 0.6rem 0 0 1.25rem;
+	}
+	#content-wrap {
+		display: flow-root;
+	}
+	html {
+		background-color: #e8ddc6;
+	}
+	body {
+		background-position: center top, center top;
+		background-size: auto 100vh, auto 100vh;
+		background-repeat: repeat, repeat;
+		background-attachment: scroll, scroll;
 	}
 }
 #side-bar .side-block,
@@ -3161,9 +3180,9 @@ div#u-adult-warning {
    - 页脚“基于 Wikidot.com”：背景透明、不磨砂；桌面端改为与
      正文右栏同宽并左对齐正文，避让左侧栏。
    ============================================================ */
-/* 管理专用：原色 #fff0f0 + 10% 不透明度（带一点点淡粉色） */
+/* 管理专用：255 21 21 / 0.05（几乎透明，带一点点红） */
 #side-bar .side-block[style*="#fff0f0"] {
-	background-color: rgba(255, 240, 240, 0.1) !important;
+	background-color: rgba(255, 21, 21, 0.05) !important;
 }
 /* 授权（最后一个侧栏块）：全透明 */
 #side-bar .side-block[style*="#ffffff"] {

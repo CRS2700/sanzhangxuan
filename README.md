@@ -50,8 +50,9 @@ CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径，在 GitHub 
 ## 说明
 
 - `sigma.css` 的基线部分来自 `sigma10/3zxp.css` 的本地资源化副本（只移除了远程 @import 并本地化资源路径），视觉覆盖在文件后半部分（第 1～24 节）。
-- **移动端侧栏（第 24 节，≤767px 单独生效）**：恢复 Sigma-10 的 `#side-bar:target` off-canvas 抽屉（默认 `left:-25rem`，点「≡」展开，点遮罩回 `#_` 收起）；抽屉容器使用与页面相同的**不透明宣纸背景**，各侧栏框内透明透出这层页面背景，不再透出正文；`height:100dvh` + `box-sizing:border-box` + `overflow-y:auto` 让内容不超出屏幕且可上下滚动。遮罩 `.close-menu` 限定在抽屉右侧 `left:15rem` 的页面区域（保留 `rgba(0,0,0,.3)` 压暗），不再遮住并压暗抽屉本身；点右侧空白仍可收起。桌面端（≥768px）侧栏的透明/磨砂与定位保持不变。
-- **站点外壳微调（第 25 节）**：实际站点侧栏“管理专用”与“授权”块带内联 `background-color`（`#fff0f0` / `#ffffff`），已用 `!important` 覆盖为管理专用 `rgba(255,240,240,0.1)`（10%，带一点点淡粉色）、授权全透明。页脚 `#footer`（“基于 Wikidot.com”）背景透明且取消 `backdrop-filter` 磨砂；桌面端页脚宽度与左边界改为与 `#main-content` 正文栏一致（左 16.5rem、右 1.25rem），不再横跨压住侧栏授权块。
+- **移动端侧栏（第 24 节，≤767px 单独生效）**：恢复 Sigma-10 的 `#side-bar:target` off-canvas 抽屉（默认 `left:-25rem`，点「≡」展开，点遮罩回 `#_` 收起）；抽屉容器使用与页面相同的**不透明宣纸背景**，各侧栏框内透明透出这层页面背景，不再透出正文；`height:100dvh` + `box-sizing:border-box` + `overflow-y:auto` 让内容不超出屏幕且可上下滚动。遮罩 `.close-menu` 限定在抽屉右侧 `left:15rem` 的页面区域（保留 `rgba(0,0,0,.3)` 压暗），不再遮住并压暗抽屉本身；点右侧空白仍可收起。桌面端（≥768px）侧栏的透明/磨砂不受影响；桌面端侧栏定位已按方案 4 改为浮动（见下）。
+- **站点外壳微调（第 25 节）**：实际站点侧栏“管理专用”与“授权”块带内联 `background-color`（`#fff0f0` / `#ffffff`），已用 `!important` 覆盖为管理专用 `rgba(255, 21, 21, 0.05)`（5%，几乎透明、带一点点红）、授权全透明。页脚 `#footer`（“基于 Wikidot.com”）背景透明且取消 `backdrop-filter` 磨砂；桌面端页脚宽度与左边界改为与 `#main-content` 正文栏一致（左 16.5rem、右 1.25rem），不再横跨压住侧栏授权块。
+- **桌面端背景铺满（方案 4，2027-01-02 确认）**：桌面端（≥768px）`#side-bar` 改为 `position: relative; float: left; margin: .6rem 0 0 1.25rem`，`#content-wrap` 改为 `display: flow-root`，让超长侧栏参与页面高度（页脚会顺延到侧栏结束之后）；`body` 纸纹改为 `background-attachment: scroll`、`background-size: auto 100vh`、`background-repeat: repeat`，随页面滚动并平铺到整页底部；桌面端 `html` 底色改为 `#e8ddc6`。手机端保持原来的 fixed cover 与 off-canvas 抽屉（仅桌面规则生效）。**为什么能一直铺**：`repeat` 把 1920×1080 的宣纸图不断平铺，`auto 100vh` 让每块高度等于视口高，背景随页面滚动。**为什么看不见接缝**：纸纹本身是低对比度、均匀的纸面纹理，图像左右/上下边缘的色差很小（实测约 1.5–3.6/通道，接近典型相邻列/行 0.7–3.8），加上暖色渐变叠加，所以接缝不明显；它不是严格无缝素材，若贴近细看可能在每 100vh 处看到极淡的横向纹理变化。
 - **缓存提示**：GitHub Pages 的 CSS 有约 10 分钟浏览器缓存；在 Wikidot 里测试新版本时，可在 `@import` 地址后加 `?v=版本号` 立即生效。
 - `demo/` 保留本地开发版的三张样式表结构。
 - 字体文件授权见 `fonts/README.md`；主题部分沿用 Sigma 的 CC BY-SA 3.0。
