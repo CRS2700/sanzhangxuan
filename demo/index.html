@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>三丈宣版式 · Sigma-10 全模块测试页</title>
+<meta name="description" content="三丈宣版式本地测试页：使用三丈宣版式资源，覆盖 Sigma-10 的全部样式与模块，可在 Dreamweaver 中实时编辑预览。">
+<!--
+	本地测试页 · 三丈宣版式
+	样式加载顺序：
+	  1. css/wikidot-base.css   （Wikidot 基础样式，本地副本）
+	  2. css/sigma10.css        （由 sigma10/3zxp.css 本地化而来，完整 Sigma-10 规则）
+	  3. css/sanzhangxuan.css   （三丈宣资源与视觉覆盖，日常主要改这个文件）
+	交互脚本：js/preview.js（只模拟选项卡 / 折叠 / 评分演示）
+	本地资源：assets/img/ 与 assets/fonts/
+-->
+<link rel="stylesheet" href="css/wikidot-base.css">
+<link rel="stylesheet" href="css/sigma10.css">
+<link rel="stylesheet" href="css/sanzhangxuan.css">
+</head>
+<body id="html-body">
+<a name="page-top"></a>
+<div id="container-wrap-wrap">
+<div id="container-wrap">
+<div id="container">
+
+<!-- ======================= 站点页眉 ======================= -->
+<div id="header">
+	<h1><a href="#page-top" title="三丈宣"><span>三丈宣</span></a></h1>
+	<h2><span>寻史，照古，续今</span></h2>
+	<div id="search-top-box" class="form-search">
+		<form id="search-top-box-form" action="javascript:;" class="input-append">
+			<input id="search-top-box-input" class="text empty search-query" type="text" size="15" name="query" value="搜索网站" title="search-top-box-input（Sigma 默认隐藏输入框）">
+			<input class="button btn" type="submit" name="search" value="搜索">
+		</form>
+	</div>
+	<div id="top-bar">
+		<div class="top-bar">
+			<ul>
+				<li>
+					<a href="#typography">版式</a>
+					<ul>
+						<li><a href="#typography">基础排版</a></li>
+						<li><a href="#tables">表格与历史</a></li>
+						<li><a href="#panels">内容面板</a></li>
+						<li><a href="#tabs">选项卡与折叠</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="#resources">资源</a>
+					<ul>
+						<li><a href="#resources">三丈宣资源自检</a></li>
+						<li><a href="#font-samples">各字体显示效果</a></li>
+						<li><a href="#images">图片与评分</a></li>
+						<li><a href="#forum">论坛组件</a></li>
+						<li><a href="#system">系统样式钩子</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="#license">许可</a>
+					<ul>
+						<li><a href="#license">许可框与页脚导航</a></li>
+						<li><a href="#code-notes">代码与脚注</a></li>
+					</ul>
+				</li>
+				<li>
+					<a href="javascript:;">参考链接</a>
+					<ul class="szx-ref-menu">
+						<li><a href="https://scpwiki.com" target="_blank" rel="noopener">SCP Wiki</a></li>
+						<li><a href="https://github.com/scpwiki/sigma" target="_blank" rel="noopener">Sigma 上游仓库</a></li>
+					</ul>
+				</li>
+			</ul>
+		</div>
+		<div class="mobile-top-bar">
+			<div class="open-menu">
+				<p><a href="#side-bar" title="打开侧栏">≡</a></p>
+			</div>
+			<ul>
+				<li><a href="#typography">版式</a></li>
+				<li><a href="#resources">资源</a></li>
+				<li><a href="#license">许可</a></li>
+			</ul>
+		</div>
+		<div class="ios-cache-issue-notification">iOS 缓存提示条（应被隐藏）</div>
+	</div>
+	<div id="login-status">
+		<span class="printuser"><a href="#typography" title="示例用户"><img class="small" src="assets/img/avatar-scp.png" alt="示例用户"></a>示例用户</span> | <a id="my-account" href="javascript:;">我的账户</a> <a id="account-topbutton" href="javascript:;">▼</a>
+		<div id="account-options">
+			<ul>
+				<li><a href="javascript:;">活动</a></li>
+				<li><a href="javascript:;">设置</a></li>
+				<li><a href="javascript:;">登出</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+<!-- ======================= / 站点页眉 ======================= -->
+
+<div id="content-wrap">
+<!-- ======================= 侧栏 ======================= -->
+<div id="side-bar">
+	<div class="side-block resources">
+		<div class="heading"><p>快速跳转</p></div>
+		<div class="menu-item"><a href="#typography">基础排版与链接</a></div>
+		<div class="menu-item"><a href="#tables">表格与历史记录</a></div>
+		<div class="menu-item"><a href="#code-notes">代码与脚注</a></div>
+		<div class="menu-item"><a href="#panels">内容面板</a></div>
+		<div class="menu-item"><a href="#tabs">选项卡与折叠</a></div>
+		<div class="menu-item"><a href="#images">图片、评分与标签</a></div>
+		<div class="menu-item"><a href="#forum">论坛组件</a></div>
+		<div class="menu-item"><a href="#system">系统样式钩子</a></div>
+		<div class="menu-item"><a href="#resources">三丈宣资源自检</a></div>
+		<div class="menu-item"><a href="#font-samples">各字体显示效果</a></div>
+	</div>
+	<div class="side-block">
+		<div class="heading"><p>组件示例</p></div>
+		<div class="side-area"><p>side-area：带内边距的侧栏区域。</p></div>
+		<div class="menu-item small"><a href="#typography">menu-item small：小字号菜单项</a></div>
+		<div class="menu-item inactive"><a href="#typography">menu-item inactive：未激活项</a></div>
+		<div class="menu-item"><a href="#resources"><img src="assets/img/avatar-seal.png" alt="">带 13px 图标的菜单项</a><span class="sub-text">sub-text：次要说明文字</span></div>
+		<ul>
+			<li>侧栏 ul / li 列表项</li>
+			<li>第二项</li>
+		</ul>
+		<div class="collapsible-block">
+			<div class="collapsible-block-folded"><a class="collapsible-block-link" href="javascript:;">▶ 展开折叠区块（侧栏）</a></div>
+			<div class="collapsible-block-unfolded" style="display: none;">
+				<div class="collapsible-block-unfolded-link"><a class="collapsible-block-link" href="javascript:;">▼ 收起折叠区块</a></div>
+				<p>侧栏 collapsible-block 展开后的内容。</p>
+			</div>
+		</div>
+	</div>
+	<div class="side-block media">
+		<div class="heading"><p>媒体模块 · media</p></div>
+		<div class="menu-item"><a href="#images"><img src="assets/img/avatar-scp.png" alt="">图片块与评分</a></div>
+		<div class="menu-item inactive"><a href="#images"><img src="assets/img/avatar-scp.png" alt="">inactive 图标</a></div>
+		<p>side-block.media：<br>img / a / inactive 状态测试。</p>
+	</div>
+	<a class="close-menu" href="#_" title="关闭侧栏"><span>关闭侧栏</span></a>
+</div>
+<!-- ======================= / 侧栏 ======================= -->
+
+<div id="main-content">
+	<div id="action-area-top"></div>
+	<div id="breadcrumbs"><a href="#page-top">SCP Wiki</a> » <a href="#resources">三丈宣版式</a> » 全模块测试页</div>
+	<div id="page-title">三丈宣版式测试页</div>
+
+	<div id="page-content">
+
+<!-- 说明与目录 -->
+<div class="content-panel standalone szx-intro-panel">
+	<div class="panel-heading"><p>三丈宣 · Sigma-10 全模块本地测试页</p></div>
+	<div class="panel-body">
+		<div class="content-toc">
+			<p><strong>页面目录</strong></p>
+			<ol>
+				<li><a href="#typography">排版与链接</a></li>
+				<li><a href="#tables">表格与历史</a></li>
+				<li><a href="#code-notes">代码与脚注</a></li>
+				<li><a href="#panels">内容面板</a></li>
+				<li><a href="#tabs">选项卡与折叠</a></li>
+				<li><a href="#images">图片、评分与标签</a></li>
+				<li><a href="#forum">论坛组件</a></li>
+				<li><a href="#system">系统样式钩子</a></li>
+				<li><a href="#resources">三丈宣资源自检</a></li>
+				<li><a href="#font-samples">各字体显示效果</a></li>
+				<li><a href="#license">许可与页脚</a></li>
+			</ol>
+		</div>
+		<p>本页把 <strong>sigma10 版式的全部样式与模块</strong>集中到一个可离线打开的页面里，并使用三丈宣版式现有素材作为主题资源：宣纸底纹、米色徽记、Bauhaus 字体、面板底图、警告条纹。</p>
+		<ul>
+			<li>样式加载顺序：<code>wikidot-base.css</code> → <code>sigma10.css</code> → <code>sanzhangxuan.css</code>。</li>
+			<li>在 Dreamweaver 中打开本文件，切到「拆分 / 实时视图」，修改 <code>css/sanzhangxuan.css</code> 并保存即可实时预览。</li>
+			<li><code>sigma10.css</code> 是 <code>sigma10/3zxp.css</code> 的本地资源化副本；<code>sanzhangxuan.css</code> 只做视觉覆盖。</li>
+		</ul>
+		<div class="szx-clear"></div>
+	</div>
+	<div class="panel-footer"><p>本地测试页 · 不加载远程样式 · 交互脚本 js/preview.js</p></div>
+</div>
+
+<!-- 01 排版 -->
+<h2 id="typography">01 · 基础排版与链接</h2>
+<h1>一级标题 h1 · 宣纸上的墨色</h1>
+<h2>二级标题 h2 · 源流</h2>
+<h3>三级标题 h3 · 古法</h3>
+<h4>四级标题 h4 · 新制</h4>
+<h5>五级标题 h5 · 校勘</h5>
+<h6>六级标题 h6 · 备注</h6>
+<p>正文段落：这是 <strong>加粗</strong>、<em>斜体</em>、<span class="emph">着重号</span>、<sup>上标</sup>、<sub>下标</sub>、<code>inline-code</code>、<span class="keycap">Ctrl</span> + <span class="keycap">S</span> 以及 <ruby>宣纸<rt>Xuānzhǐ</rt></ruby> 的示例。三丈宣，又名三丈特宣，是手工抄制的超大规格宣纸。</p>
+<p>链接示例：<a href="#typography">普通链接</a>、<a href="#visited-example">另一条链接</a>、<a class="newpage" href="#newpage-example">不存在的页面（.newpage）</a>。悬停可检查 a:hover 样式。</p>
+<p>标签样式：<a class="tags" href="#resources">三丈宣</a> <a class="tags" href="#tabs">版式测试</a>　遮黑测试：<span class="bblock">bblock：悬停变暗绿</span>　<span class="dblock">dblock：悬停显形</span></p>
+<div class="meta-title"><p>meta-title 示例 · 元标题</p></div>
+<div class="unmargined"><p>unmargined &gt; p：无外边距的紧凑行。</p></div>
+<ul>
+	<li>无序列表项（默认方形记号）</li>
+	<li>嵌套列表
+		<ul>
+			<li>第二层列表项</li>
+			<li>另一个第二层项</li>
+		</ul>
+	</li>
+</ul>
+<ol>
+	<li>有序列表第一步</li>
+	<li>有序列表第二步</li>
+</ol>
+<blockquote><p>blockquote：带左侧朱砂线的引用块。引号内的内容用于测试引用样式与行高。</p></blockquote>
+<div class="blockquote"><p>div.blockquote：虚线边框的引用容器。</p></div>
+<div class="blockquote curved"><p>div.curved：圆角引用容器。</p></div>
+<div class="sexy-box">
+	<p>div.sexy-box：旧版美观盒子，内含 image-container。</p>
+	<div class="image-container"><img src="assets/img/logo-ink.png" alt="三丈宣墨色徽记" width="88"></div>
+</div>
+<hr>
+
+<!-- 02 表格 -->
+<h2 id="tables">02 · 表格与历史记录</h2>
+<table class="wiki-content-table">
+	<thead>
+		<tr><th>样式模块</th><th>选择器 / 说明</th><th>测试状态</th></tr>
+	</thead>
+	<tbody>
+		<tr class="alternate"><td>正文段落</td><td><code>#page-content p</code></td><td>已覆盖</td></tr>
+		<tr class="alternate"><td>无序列表</td><td><code>ul / li</code></td><td>已覆盖</td></tr>
+		<tr class="alternate"><td>表格</td><td><code>table / .alternate</code></td><td>已覆盖</td></tr>
+		<tr class="alternate"><td>代码块</td><td><code>div.code pre</code></td><td>已覆盖</td></tr>
+		<tr class="alternate"><td>折叠区块</td><td><code>.collapsible-block</code></td><td>已覆盖</td></tr>
+		<tr class="alternate"><td>评分组件</td><td><code>.page-rate-widget-box</code></td><td>已覆盖</td></tr>
+	</tbody>
+</table>
+<p>下列两张表用于历史与变更列表的选择器：</p>
+<table class="page-history">
+	<tbody>
+		<tr><td class="name">第 3 版</td><td>调整三丈宣配色</td><td>2027-01-01</td><td class="revision-no">3</td></tr>
+		<tr><td class="name">第 2 版</td><td>补充论坛组件</td><td>2027-01-01</td><td class="revision-no">2</td></tr>
+		<tr><td class="name">第 1 版</td><td>建立测试页</td><td>2027-01-01</td><td class="revision-no">1</td></tr>
+	</tbody>
+</table>
+<table class="changes-list">
+	<tbody>
+		<tr class="changes-list-item"><td class="title">三丈宣版式测试页</td><td class="flags">N</td><td class="mod-date">2027-01-01</td><td class="mod-by">示例用户</td><td class="revision-no">3</td></tr>
+		<tr class="changes-list-item"><td class="title">三丈宣版式测试页</td><td class="flags">M</td><td class="mod-date">2026-05-25</td><td class="mod-by">示例用户</td><td class="revision-no">2</td></tr>
+	</tbody>
+</table>
+
+<!-- 03 代码与脚注 -->
+<h2 id="code-notes">03 · 代码块与脚注</h2>
+<div class="code"><pre>.sanzhangxuan-test {
+	--ink: #2f2119;
+	--paper: #fbf6ea;
+	background-image: url("../assets/img/xuanzhi-paper.png");
+}</pre></div>
+<p>行内代码：<code>background: url("../assets/img/xuanzhi-paper.png")</code></p>
+<div class="page-source"><pre>page-source 示例：
+[[include :component:theme]]
+[[module CSS]]</pre></div>
+<hr>
+<div class="footnote"><span class="f-heading">脚注：</span><span class="f-content">这是一个脚注内容示例（.footnote .f-content）。</span></div>
+<div class="footnote-footer">脚注页脚（.footnote-footer）。</div>
+<div class="reference"><div class="r-content">参考文献正文（.reference .r-content）。</div></div>
+<div class="bibitems"><div class="bibitem">[1] 引文书目条目（.bibitems .bibitem）。</div></div>
+
+<!-- 04 面板 -->
+<h2 id="panels">04 · 内容面板（content-panel）</h2>
+<div class="content-panel standalone">
+	<div class="panel-heading"><p>standalone · 独立面板</p></div>
+	<div class="panel-body"><p>独立面板正文：使用 panel-heading、panel-body、panel-footer 三个部分。背景来自本地 panel-bg-gradient-reverse.png。</p></div>
+	<div class="panel-footer"><p>panel-footer · <a href="#panels">返回面板</a></p></div>
+</div>
+<div class="content-panel series">
+	<div class="panel-heading"><p>series · 系列面板</p></div>
+	<div class="panel-body"><p>系列面板带左右 20px 内边距与 20px 下外边距。</p></div>
+</div>
+<div class="content-panel standalone centered">
+	<div class="panel-heading"><p>centered · 居中面板</p></div>
+	<div class="panel-body"><p>文字居中显示，用于标题或摘要。</p></div>
+</div>
+<div class="content-panel standalone left-column">
+	<div class="panel-heading"><p>left-column</p></div>
+	<div class="panel-body"><p>左栏，默认 48% 宽度。</p></div>
+</div>
+<div class="content-panel standalone right-column">
+	<div class="panel-heading"><p>right-column</p></div>
+	<div class="panel-body"><p>右栏，默认 48% 宽度。</p></div>
+</div>
+<div class="szx-clear"></div>
+
+<!-- 05 选项卡与折叠 -->
+<h2 id="tabs">05 · 选项卡与折叠区块</h2>
+<div class="yui-navset">
+	<ul class="yui-nav">
+		<li class="selected"><a href="#tab-source"><em>源流</em></a></li>
+		<li><a href="#tab-paper"><em>纸墨</em></a></li>
+		<li><a href="#tab-use"><em>用法</em></a></li>
+	</ul>
+	<div class="yui-content">
+		<div id="tab-source"><p>第一页：Sigma-10 源自 SCP Wiki 的站点主题，三丈宣版式在其基础上进行本地化改造。</p></div>
+		<div id="tab-paper"><p>第二页：宣纸底纹来自 xuanzhi-test.png（原始素材为根目录 xuanzhi-test.png）。</p></div>
+		<div id="tab-use"><p>第三页：选项卡切换由本地 js/preview.js 演示，真实站点里由 YUI 提供同样的结构。</p></div>
+	</div>
+</div>
+<div class="collapsible-block">
+	<div class="collapsible-block-folded"><a class="collapsible-block-link" href="javascript:;">▶ 展开：collapsible-block（正文内）</a></div>
+	<div class="collapsible-block-unfolded" style="display: none;">
+		<div class="collapsible-block-unfolded-link"><a class="collapsible-block-link" href="javascript:;">▼ 收起：collapsible-block</a></div>
+		<p>展开后的正文内容：折叠区块使用 folded / unfolded 两层容器，点击链接切换显示。</p>
+	</div>
+</div>
+
+<!-- 06 图片、评分、标签 -->
+<h2 id="images">06 · 图片块、评分与标签</h2>
+<h3>A · 透明底纹版（<code>szx-img-ghost</code>）</h3>
+<p>图片块和图注都不设背景、也不做背景模糊，宣纸底纹直接透出来；位置分别用 block-right、block-left 和 block-center 测试。</p>
+<div class="scp-image-block block-right szx-img-ghost">
+	<img src="assets/img/xuanzhi-paper.png" alt="宣纸底纹 xuanzhi-test.png">
+	<div class="scp-image-caption"><p>图 A1：宣纸底纹（xuanzhi-test.png）</p></div>
+</div>
+<p>右侧浮动 + 透明底：正文环绕，图片框与图注背后都是宣纸底纹。</p>
+<div class="scp-image-block block-left szx-img-ghost">
+	<img src="assets/img/logo-beige.png" alt="三丈宣米色徽记">
+	<div class="scp-image-caption"><p>图 A2：米色徽记（nnnnlogo.png）</p></div>
+</div>
+<p>左侧浮动 + 透明底：徽记的透明区域也直接透出底纹。</p>
+<div class="szx-clear"></div>
+<div class="scp-image-block block-center szx-img-ghost">
+	<img src="assets/img/logo-ink.png" alt="三丈宣墨色徽记">
+	<div class="scp-image-caption"><p>图 A3：墨色徽记（nnnlogo.png）</p></div>
+</div>
+<div class="szx-clear"></div>
+<h3>B · 图片区纯白 · 图注透明版（<code>szx-img-solid</code>）</h3>
+<p>图片区域保持纯白 <code>#fff</code> 背景、不透底纹；图注改为透明底，直接透出宣纸底纹；都不做背景模糊，边框同样为朱砂色。</p>
+<div class="scp-image-block block-right szx-img-solid">
+	<img src="assets/img/xuanzhi-paper.png" alt="宣纸底纹 xuanzhi-test.png（纯白版）">
+	<div class="scp-image-caption"><p>图 B1：宣纸底纹（图片区纯白、图注透明）</p></div>
+</div>
+<p>右侧浮动 + 图片区纯白：图片保持纯白底，图注透明，透出底纹。</p>
+<div class="scp-image-block block-left szx-img-solid">
+	<img src="assets/img/logo-beige.png" alt="三丈宣米色徽记（纯白版）">
+	<div class="scp-image-caption"><p>图 B2：米色徽记（图片区纯白、图注透明）</p></div>
+</div>
+<p>左侧浮动 + 图片区纯白：徽记的透明区域显示为纯白底，图注透明。</p>
+<div class="szx-clear"></div>
+<div class="scp-image-block block-center szx-img-solid">
+	<img src="assets/img/logo-ink.png" alt="三丈宣墨色徽记（纯白版）">
+	<div class="scp-image-caption"><p>图 B3：墨色徽记（图片区纯白、图注透明）</p></div>
+</div>
+<div class="szx-clear"></div>
+<p>评分组件（点击 ▲ / ▼ / 取消可查看演示计数；真实站点由 Wikidot 模块驱动）：</p>
+<div class="page-rate-widget-box" id="szx-rating">
+	<span class="rate-points">评分：<span class="number">+12</span></span>
+	<span class="rateup"><a href="javascript:;" title="喜欢">▲</a></span>
+	<span class="ratedown"><a href="javascript:;" title="不喜欢">▼</a></span>
+	<span class="cancel"><a href="javascript:;" title="取消">x</a></span>
+</div>
+
+<!-- 07 论坛 -->
+<h2 id="forum">07 · 论坛组件</h2>
+<div class="forum-thread-box">
+	<div class="description-block"><p>forum-thread-box .description-block：论坛主题说明块，带圆角、投影与内阴影。</p></div>
+	<div class="thread-container">
+		<div class="post">
+			<div class="head"><span class="printuser"><a href="#forum"><img class="small" src="assets/img/avatar-seal.png" alt="头像"></a>示例发帖人</span> <span class="odate">2027-01-01</span></div>
+			<div class="content"><p>帖子正文（.thread-container .post .content）：这一层用于测试帖子内容区的样式。</p></div>
+			<div class="signature"><p>签名（.signature 应被隐藏）。</p></div>
+		</div>
+		<div class="post-container">
+			<div class="post-container">
+				<div class="head"><p>嵌套回复（.post-container .post-container）</p></div>
+				<div class="content"><p>嵌套层级带有左侧 2px 分隔线。</p></div>
+			</div>
+		</div>
+	</div>
+</div>
+<div id="avatar-hover-container"><p>#avatar-hover-container（应被隐藏）。</p></div>
+
+<!-- 08 系统组件 -->
+<h2 id="system">08 · 系统、表单与移动端样式钩子</h2>
+<p>这一节包含只在特定 Wikidot 场景出现的选择器，便于一次性检查完整 CSS。</p>
+<div class="content-panel standalone">
+	<div class="panel-heading"><p>表单与上传控件</p></div>
+	<div class="panel-body">
+		<form action="javascript:;" method="post">
+			<label for="edit-page-title">页面标题输入框（#edit-page-title）：</label><br>
+			<input id="edit-page-title" class="form-control" type="text" value="三丈宣版式测试页"><br><br>
+			<label for="edit-page-comments">编辑备注（#edit-page-comments）：</label><br>
+			<textarea id="edit-page-comments" rows="3">textarea 继承字体设置。</textarea>
+			<p>form-control 宽度 95%；input / textarea 字体继承。</p>
+		</form>
+		<div id="file-upload-box-ajax"><p>#file-upload-box-ajax：文件上传框占位（display: block !important）。</p></div>
+		<div id="recent-posts-category"><p>#recent-posts-category：近期帖子分类占位（移动端全宽）。</p></div>
+	</div>
+</div>
+<div class="unflad-user-abusive">.unflad-user-abusive 示例：红褐色大字提示。</div>
+<div id="u-adult-warning">
+	<div id="u-adult-header"><p>内容警告</p></div>
+	<p>div#u-adult-warning：成人内容警告组件，背景使用本地 warning-bg.png 条纹。</p>
+	<div class="error-block">div#u-adult-warning &gt; .error-block</div>
+</div>
+<div class="scpnet-interwiki-wrapper">
+	<iframe class="scpnet-interwiki-frame" title="scpnet-interwiki-frame（样式要求高度 0）" src="about:blank"></iframe>
+</div>
+<p>编辑锁定计时器：<span id="lock-timer">00:59</span>（等宽数字 #lock-timer）。</p>
+<div class="owindow" style="position: static; width: auto; max-width: 100%; margin: 1em 0;">
+	<div class="close">×</div>
+	<div class="title">owindow · 旧版弹窗外壳</div>
+	<div class="content"><p>弹窗内容示例（.owindow；移动端会放大宽度）。</p></div>
+	<div class="button-bar"><a class="btn-primary" href="javascript:;">确定</a> <a href="javascript:;">取消</a></div>
+</div>
+
+<!-- 09 资源自检 -->
+<h2 id="resources">09 · 三丈宣资源自检</h2>
+<p>这些文件全部来自三丈宣版式工作目录，并已复制到本测试页的 <code>assets/</code> 内。如果下方图片、底纹和字体显示正常，说明相对路径可用。</p>
+<div class="szx-resource-grid">
+	<div class="szx-resource-card"><img src="assets/img/logo-beige.png" alt="米色徽记" style="width: 96px; height: auto;"><strong>logo-beige.png</strong><br>nnnnlogo.png</div>
+	<div class="szx-resource-card"><img src="assets/img/logo-ink.png" alt="墨色徽记" style="width: 96px; height: auto;"><strong>logo-ink.png</strong><br>nnnlogo.png</div>
+	<div class="szx-resource-card"><div class="szx-swatch-paper"></div><strong>宣纸底纹</strong><br>xuanzhi-test.png</div>
+	<div class="szx-resource-card"><div class="szx-swatch-panel"></div><strong>面板底图</strong><br>panel-bg-gradient-reverse.png</div>
+	<div class="szx-resource-card"><div class="szx-swatch-warning"></div><strong>警告条纹</strong><br>warning-bg.png</div>
+</div>
+<div class="szx-clear"></div>
+<p><strong>字体自检：</strong></p>
+<p class="szx-font-bauhaus">BauhausLTDemi · Sanzhangxuan 615 · 0123456789</p>
+<p class="szx-font-normalcy">Sans Normalcy · SCP WIKI · 三丈宣</p>
+<p class="szx-font-redact">RedactRect：████████</p>
+<p>说明：Sans Normalcy、RedactRect 来自 sigma10/fonts；Bauhaus 来自根目录 itc-bauhaus-lt-demi.ttf。</p>
+
+<!-- 10 各字体显示效果 -->
+<h2 id="font-samples">10 · 各字体显示效果</h2>
+<p>以下字体均来自本机 <code>C:\Windows\Fonts</code>，全部使用统一样例：<strong>Innovation in China 中国智造,慧及全球 0123456789 24</strong>。每一行下方即为该字体实际渲染的文字。</p>
+<div class="szx-font-sample-list">
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">草檀斋毛泽东字体常规</div>
+		<div class="szx-font-sample-text szx-font-caotanzhai">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">等线</div>
+		<div class="szx-font-sample-text szx-font-dengxian">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">方正舒体 常规</div>
+		<div class="szx-font-sample-text szx-font-fzshuti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">黑体 常规</div>
+		<div class="szx-font-sample-text szx-font-heiti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文彩云 常规</div>
+		<div class="szx-font-sample-text szx-font-stcaiyun">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文仿宋 常规</div>
+		<div class="szx-font-sample-text szx-font-stfangsong">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文细黑 常规</div>
+		<div class="szx-font-sample-text szx-font-stxihei">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文中宋 常规</div>
+		<div class="szx-font-sample-text szx-font-stzhongsong">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">楷体 常规</div>
+		<div class="szx-font-sample-text szx-font-kaiti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">隶书 常规</div>
+		<div class="szx-font-sample-text szx-font-lishu">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">宋体 常规</div>
+		<div class="szx-font-sample-text szx-font-simsun">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">微软雅黑</div>
+		<div class="szx-font-sample-text szx-font-microsoftyahei">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">新宋体 常规</div>
+		<div class="szx-font-sample-text szx-font-nsimsun">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">幼圆 常规</div>
+		<div class="szx-font-sample-text szx-font-youyuan">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">方正小标宋简体常规</div>
+		<div class="szx-font-sample-text szx-font-fzxbs">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">仿宋 GB2312 常规</div>
+		<div class="szx-font-sample-text szx-font-fangsong-gb2312">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">方正姚体 常规</div>
+		<div class="szx-font-sample-text szx-font-fzyaoti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">仿宋 常规</div>
+		<div class="szx-font-sample-text szx-font-fangsong">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文琥珀 常规</div>
+		<div class="szx-font-sample-text szx-font-sthupo">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文楷体 常规</div>
+		<div class="szx-font-sample-text szx-font-stkaiti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文隶书 常规</div>
+		<div class="szx-font-sample-text szx-font-stliti">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文宋体 常规</div>
+		<div class="szx-font-sample-text szx-font-stsong">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文新魏 常规</div>
+		<div class="szx-font-sample-text szx-font-stxinwei">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+	<div class="szx-font-sample">
+		<div class="szx-font-sample-name">华文行楷 常规</div>
+		<div class="szx-font-sample-text szx-font-stxingkai">Innovation in China 中国智造,慧及全球 0123456789 24</div>
+	</div>
+</div>
+
+<!-- 10 许可 -->
+<h2 id="license">11 · 许可框与页脚导航</h2>
+<div class="licensebox">
+	<div class="collapsible-block">
+		<div class="collapsible-block-folded"><a class="collapsible-block-link" href="javascript:;">展开：许可信息（licensebox）</a></div>
+		<div class="collapsible-block-unfolded" style="display: none;">
+			<div class="collapsible-block-unfolded-link"><a class="collapsible-block-link" href="javascript:;">收起：许可信息</a></div>
+			<p>本页是本地测试页，用于验证三丈宣版式；页面结构与样式来自 SCP Wiki Sigma-10 主题（CC BY-SA 3.0）。</p>
+		</div>
+	</div>
+</div>
+<div class="footer-wikiwalk-nav"><p>&lt;&lt; <a href="#typography">上一页</a> | <a href="#resources">三丈宣资源</a> | <a href="#license">下一页</a> &gt;&gt;</p></div>
+
+	</div><!-- /#page-content -->
+	<div id="page-info-break"></div>
+	<div id="page-info">页面版本：三丈宣-测试页-20270101　|　最后编辑：2027-01-01</div>
+	<div class="page-tags"><span>标签：<a href="#resources">三丈宣</a> <a href="#tabs">版式</a> <a href="#tabs">本地测试</a> <a href="/system:page-tags/tag/_hidden">_hidden（应隐藏）</a></span></div>
+	<div id="license-area">本测试页采用 CC BY-SA 3.0；三丈宣图片资源版权归原作者所有。</div>
+</div>
+<!-- ======================= / 主内容 ======================= -->
+</div>
+<!-- ======================= / content-wrap ======================= -->
+
+<div id="footer">
+	<div class="options">
+		<a href="#page-top">说明</a> | <a href="#license">服务条款</a> | <a href="#license">隐私</a> | <a href="#license">报告错误</a>
+	</div>
+	<p>三丈宣版式测试页 · 本地静态预览 · Sigma-10</p>
+</div>
+
+</div><!-- /#container -->
+</div><!-- /#container-wrap -->
+</div><!-- /#container-wrap-wrap -->
+<script src="js/preview.js"></script>
+</body>
+</html>

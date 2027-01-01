@@ -1,0 +1,36 @@
+---
+# 这个文件（.stylelintrc.yaml）是 Stylelint 的配置文件，用于定义 CSS 代码的 linting 规则。它扩展了标准配置（stylelint-config-standard），并自定义了规则，如最大嵌套深度、注释样式、选择器大小写等，以确保 CSS 代码的质量、一致性和最佳实践。
+extends: stylelint-config-standard
+
+rules:
+  max-nesting-depth: 2
+  no-unknown-animations: true
+
+  rule-empty-line-before:
+    - always
+    - except: ['after-single-line-comment', 'first-nested']
+
+  import-notation: url
+  selector-type-case: lower
+  value-keyword-case: lower
+  font-family-name-quotes: always-where-recommended
+  color-function-notation: legacy
+  alpha-value-notation: number
+  custom-property-empty-line-before: never
+  media-feature-range-notation: prefix
+
+  comment-empty-line-before:
+    - always
+    - except: ['first-nested']
+
+  comment-whitespace-inside: always
+  comment-word-disallowed-list: ['TODO', 'FIXME']
+
+  # Remove these rules eventually, see https://scuttle.atlassian.net/browse/TT-56
+  property-no-vendor-prefix: null
+  value-no-vendor-prefix: null
+  at-rule-no-vendor-prefix: null
+
+  # Disable this rule for now, it produces hundreds of incidents
+  # and would require significant refactoring to resolve.
+  no-descending-specificity: null
