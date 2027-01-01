@@ -35,16 +35,19 @@
 }
 
 /* ---------- 1. 宣纸底纹 ---------- */
+/* 所有宽度通用：scroll 平铺背景。auto 100vh 保持图片宽高比不变，
+   不会横向压缩；手机端与桌面窄窗也随页面滚动（避免 iOS 对
+   background-attachment: fixed 支持不稳定导致的缩放/纹理发糊）。 */
 html {
-	background-color: #d9cdb6;
+	background-color: #e8ddc6;
 }
 body {
 	background-color: #e8ddc6;
 	background-image: linear-gradient(rgba(206, 176, 128, 0.28), rgba(206, 176, 128, 0.28)), url("../assets/img/xuanzhi-paper.png");
-	background-position: center center, center center;
-	background-size: cover, cover;
-	background-repeat: no-repeat, no-repeat;
-	background-attachment: fixed, fixed;
+	background-position: center top, center top;
+	background-size: auto 100vh, auto 100vh;
+	background-repeat: repeat, repeat;
+	background-attachment: scroll, scroll;
 	color: var(--szx-ink);
 	font-family: var(--szx-serif);
 	font-weight: var(--szx-body-weight);
@@ -247,8 +250,8 @@ div#container-wrap {
 /* 桌面端：方案 4 —— 侧栏参与页面高度（2027-01-02 确认）
    - #side-bar 改为 float，让 #content-wrap 的 flow-root 能包含它，
      页面高度包含超长侧栏，页脚也随之排到侧栏结束之后。
-   - 纸纹在桌面端改为 scroll 平铺（auto 100vh、repeat），随页面滚动
-     一直铺到侧栏底部；手机端保持原来的 fixed cover，off-canvas 抽屉不变。 */
+   - 纸纹的 scroll 平铺背景已改为所有宽度通用（第 1 节），桌面窄窗与
+     手机也会随页面滚动；此处只保留桌面端的侧栏布局规则。 */
 @media (min-width: 768px) {
 	#side-bar {
 		position: relative;
@@ -260,15 +263,6 @@ div#container-wrap {
 	}
 	#content-wrap {
 		display: flow-root;
-	}
-	html {
-		background-color: #e8ddc6;
-	}
-	body {
-		background-position: center top, center top;
-		background-size: auto 100vh, auto 100vh;
-		background-repeat: repeat, repeat;
-		background-attachment: scroll, scroll;
 	}
 }
 #side-bar .side-block,
@@ -1414,10 +1408,10 @@ div#u-adult-warning {
 		background-image:
 			linear-gradient(rgba(206, 176, 128, 0.28), rgba(206, 176, 128, 0.28)),
 			url("../assets/img/xuanzhi-paper.png");
-		background-position: center center, center center;
-		background-size: cover, cover;
-		background-repeat: no-repeat, no-repeat;
-		background-attachment: fixed, fixed;
+		background-position: center top, center top;
+		background-size: auto 100vh, auto 100vh;
+		background-repeat: repeat, repeat;
+		background-attachment: scroll, scroll;
 	}
 	#side-bar:target {
 		left: 0;
