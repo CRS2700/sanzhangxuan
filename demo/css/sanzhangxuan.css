@@ -1427,9 +1427,9 @@ div#u-adult-warning {
    - 页脚“基于 Wikidot.com”：背景透明、不磨砂；桌面端改为与
      正文右栏同宽并左对齐正文，避让左侧栏。
    ============================================================ */
-/* 管理专用：原色 #fff0f0 + 5% 不透明度（几乎透明） */
+/* 管理专用：原色 #fff0f0 + 10% 不透明度（带一点点淡粉色） */
 #side-bar .side-block[style*="#fff0f0"] {
-	background-color: rgba(255, 240, 240, 0.05) !important;
+	background-color: rgba(255, 240, 240, 0.1) !important;
 }
 /* 授权（最后一个侧栏块）：全透明 */
 #side-bar .side-block[style*="#ffffff"] {
