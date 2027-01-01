@@ -3153,3 +3153,35 @@ div#u-adult-warning {
 		height: 100dvh;
 	}
 }
+
+/* ============================================================
+   25. 站点外壳：管理 / 授权侧栏块与页脚
+   - 站点侧栏的“管理专用”与“授权”块带内联 background-color
+     （#fff0f0 / #ffffff），普通规则压不过，需 !important 覆盖。
+   - 页脚“基于 Wikidot.com”：背景透明、不磨砂；桌面端改为与
+     正文右栏同宽并左对齐正文，避让左侧栏。
+   ============================================================ */
+/* 管理专用：原色 #fff0f0 + 5% 不透明度（几乎透明） */
+#side-bar .side-block[style*="#fff0f0"] {
+	background-color: rgba(255, 240, 240, 0.05) !important;
+}
+/* 授权（最后一个侧栏块）：全透明 */
+#side-bar .side-block[style*="#ffffff"] {
+	background-color: transparent !important;
+}
+/* 页脚：背景透明、取消磨砂 */
+#footer {
+	background: transparent !important;
+	-webkit-backdrop-filter: none !important;
+	backdrop-filter: none !important;
+}
+@media (min-width: 768px) {
+	/* 与 #main-content 的左右边界对齐：左边 16.5rem、右边 1.25rem */
+	#footer {
+		box-sizing: border-box;
+		width: calc(min(90%, 64rem) - 17.75rem);
+		max-width: none;
+		margin-left: calc((100% - min(90%, 64rem)) / 2 + 16.5rem);
+		margin-right: 0;
+	}
+}
