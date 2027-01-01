@@ -50,7 +50,7 @@ CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径，在 GitHub 
 ## 说明
 
 - `sigma.css` 的基线部分来自 `sigma10/3zxp.css` 的本地资源化副本（只移除了远程 @import 并本地化资源路径），视觉覆盖在文件后半部分（第 1～24 节）。
-- **移动端侧栏（第 24 节，≤767px 单独生效）**：恢复 Sigma-10 的 `#side-bar:target` off-canvas 抽屉（默认 `left:-25rem`，点「≡」展开，点遮罩回 `#_` 收起）；抽屉容器使用与页面相同的**不透明宣纸背景**，各侧栏框内透明透出这层页面背景，不再透出正文；`height:100dvh` + `box-sizing:border-box` + `overflow-y:auto` 让内容不超出屏幕且可上下滚动。桌面端（≥768px）侧栏的透明/磨砂与定位保持不变。
+- **移动端侧栏（第 24 节，≤767px 单独生效）**：恢复 Sigma-10 的 `#side-bar:target` off-canvas 抽屉（默认 `left:-25rem`，点「≡」展开，点遮罩回 `#_` 收起）；抽屉容器使用与页面相同的**不透明宣纸背景**，各侧栏框内透明透出这层页面背景，不再透出正文；`height:100dvh` + `box-sizing:border-box` + `overflow-y:auto` 让内容不超出屏幕且可上下滚动。遮罩 `.close-menu` 限定在抽屉右侧 `left:15rem` 的页面区域（保留 `rgba(0,0,0,.3)` 压暗），不再遮住并压暗抽屉本身；点右侧空白仍可收起。桌面端（≥768px）侧栏的透明/磨砂与定位保持不变。
 - **缓存提示**：GitHub Pages 的 CSS 有约 10 分钟浏览器缓存；在 Wikidot 里测试新版本时，可在 `@import` 地址后加 `?v=版本号` 立即生效。
 - `demo/` 保留本地开发版的三张样式表结构。
 - 字体文件授权见 `fonts/README.md`；主题部分沿用 Sigma 的 CC BY-SA 3.0。

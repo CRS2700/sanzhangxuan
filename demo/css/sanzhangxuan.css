@@ -1410,4 +1410,12 @@ div#u-adult-warning {
 		background-color: transparent;
 		background-image: none;
 	}
+	/* 遮罩只压暗抽屉右侧的页面，不再覆盖/压暗侧栏本身；点右侧空白仍可收起 */
+	#side-bar .close-menu {
+		left: 15rem;
+		right: 0;
+		width: auto;
+		height: 100vh;
+		height: 100dvh;
+	}
 }
