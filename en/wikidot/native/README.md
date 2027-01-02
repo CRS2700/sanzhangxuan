@@ -4,7 +4,7 @@
 
 ## 写入顺序（避免中途破版）
 
-1. 先建 11 个新页面：7 个 `fragment:front-page-*`、`fragment:wl-front-page-box`、`component:toggle-sidebar`、`component:license-box`、`component:license-box-end`。
+1. 先建 12 个新页面：8 个 `fragment:front-page-*`（含 `fragment:front-page-event`）、`fragment:wl-front-page-box`、`component:toggle-sidebar`、`component:license-box`、`component:license-box-end`。
 2. 再更新 `component:theme`、`nav:top`、`nav:side`。
 3. 然后更新 `start`（主页）。
 4. 最后把 `sanzhangxuan-conflict-test` 改成停用说明（可选）。
@@ -16,15 +16,22 @@
 
 ## 与英文原站的对应
 
-- `start.wiki` = 英文 `main` 源码，改为本地 `[[include]]`；
-  - 首页 fragment 图片、Wanderers logo、feature 艺术图、隐藏缩略图改为 GitHub Pages 本地资源；
-  - 四个 feature 链接改为英文站绝对 URL；
-  - 许可区的 `[[[theme:site]]]` 等改为英文站链接；
+- `start.wiki` = 英文 `main` 的模块结构（本地 `[[include]]`），但**旧站有对应内容的模块回迁为旧 615 中文内容/图片**；
+  - `fragment:front-page-header`：旧 615 警告头 + 欢迎语 + 旧站链接；
+  - `fragment:front-page-event`：旧 615 欢迎横幅图（本地化到 GitHub Pages，链到 `/scpb`）；
+  - `fragment:front-page-features`：旧 615 四个精选（SCP 灋 / 故事 / 未定 GOI / 未定评论者焦点）；
+  - `fragment:front-page-artist-showcase`：旧中文题注；旧站未配置图片，沿用新版式默认艺术图；
+  - `fragment:front-page-news-bulletin`：旧 615 两条新闻 + 新闻归档；
+  - `fragment:front-page-international-branches`：旧中文 INT 文字、中文语言标签、新版式本地化 logo；
+  - **英文站独有的新模块保持英文原样**：声明条、`fragment:front-page-discover`（Read/Discover/网关）、Wanderers 框、license-box；
+  - 隐藏缩略图、Wanderers logo、feature 艺术图改为 GitHub Pages 本地资源；
   - 末尾追加 `front-page-overrides.css` 的导入，让三丈宣调色覆盖最后加载。
 - `fragment-front-page-gridcode.wiki` = 英文 `fragment:front-page-gridcode`（`[[module CSS]]` 原样，36521 字符）。
   - CSS 中的 `#u-fp-*` 与 Wikidot 自动给自定义 `id` 加 `u-` 前缀的行为匹配（测试站旧 `nav:side` 的 `sb_scp` 也渲染成 `u-sb_scp`）。
-- `fragment-front-page-header/features/artist-showcase/news-bulletin/discover.wiki` = 英文原始 fragment；站内链接已转成英文站绝对 URL；`news-bulletin` 复制时混入的页脚文本已去掉。
-- `fragment-front-page-international-branches.wiki` = 英文原始 fragment；17 个 logo 全部改到 `en/assets/`。
+- `fragment-front-page-header/features/artist-showcase/news-bulletin.wiki` = 旧 615 中文内容 + 新版式（Sigma-10）对应模块结构；旧版式源码保留在页尾 HTML 注释。
+- `fragment-front-page-discover.wiki` = 英文原始 fragment（新布局独有，未改内容；仍为英文）。
+- `fragment-front-page-international-branches.wiki` = 旧 615 中文 INT 内容 + 新版式 INT 结构和 INT CSS；16 个分部 logo 用新版式本地化资源，新增印度尼西亚语；旧源码保留在页尾 HTML 注释。
+- `fragment-front-page-event.wiki` = 新建：旧 615 欢迎横幅图放入新版式 `#fp-event` 区域；图为 `en/assets/old-615-welcome-banner.webp`（由旧 8.26MB PNG 压成 2,000×900 WebP，111,616 B）；模块只含新版式 CSS。
 - `fragment-wl-front-page-box.wiki` = 英文原始 Wanderers 模板（保留 `css=--` / `div=--` 的原始条件结构）；3 张背景图与 logo 本地化；字体 @import 保留外链。
 - `component-toggle-sidebar.wiki` = 英文原始组件；`[[module CSS]]` 的 `@import` 改到 `en/css/toggle-sidebar.css`。
 - `component-license-box.wiki` = 本地重建的 license-box 前端（英文 `component:license-box-backend` 原始源码本次未提供，折叠框/引用行/说明文字按英文首页渲染结果重建；许可条目仍由 `main` 的 `[[<]]` 块传入）。
@@ -41,7 +48,7 @@
 
 ## 测试站实际状态（2027-01-03）
 
-- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面（2027-01-03 完成，包括 `sanzhangxuan-conflict-test` 的停用改版），并把旧故事页 `scp-int-translation-hub` 改造成新版式。
+- 已在 `site-cn-615-test.wikidot.com` 写入上述页面（2027-01-03 完成，包括 `sanzhangxuan-conflict-test` 的停用改版、`fragment:front-page-event` 新建），并把旧故事页 `scp-int-translation-hub` 改造成新版式。
 - 更新已有页面时，**旧 615 源码没有删除**：全部保留在页面末尾的 `[[html]]` + `<!-- ... -->` 注释区，渲染时由 Wikidot 放进隐藏的 HTML block iframe。
 - `start` 的旧 615 源码里含 `[[include ...]]`；为防止 Wikidot 在 HTML 框内继续解析旧 include，已在保留区把所有 `[[` 的中间加入零宽空格（U+200B）。旧代码仍完整存在，但如需重新启用需去掉这些零宽字符。
 - `component:theme` 的旧 70KB 主题源码保留在 HTML 注释中；`/component:theme/code/1` 现在返回新的 `@import`，旧主题仍可通过 `/component:theme/code/2` 取到。
@@ -49,9 +56,13 @@
 - 旧顶栏/侧栏源码保留在 `nav:top` / `nav:side` 页尾 HTML 注释区（渲染为隐藏 iframe）；已实测首页 `<style>` 不再出现 `hide-ios`、`adminbright`、`interwiki`，旧 CSS 只在隐藏 iframe 内部。
 - 旧故事页源码保留在 `scp-int-translation-hub` 页尾 HTML 注释区；新页面只加载新主题，旧 5KB 内联 CSS 与 activity-marker include 不再运行。
 - `component:license-box` 已改为纯 Wiki 段落（不再出现转义 `<p>`）；`license-box-end` 原始文件混入的页脚文本已去掉。
-- 测试站实测：`/start` 只出现 1 个 `u-fp-opener`，没有 `winter-contest-banner`、`.grid`、`.newsbox`、旧中文新闻；首页 26 个 `<img>` 全部为 GitHub Pages 本地图；仅保留字体外部依赖。
+- 测试站实测：`/start` 只出现 1 个 `u-fp-opener`，没有 `winter-contest-banner`、`.grid`、`.newsbox`、`alertbar` 等旧类名；旧 615 内容以新版式模块显示（中文警告头、欢迎横幅图、精选、艺术题注、两条新闻、INT）。
 - 顶栏/侧栏已迁回旧 615 中文内容；`/start` 上英文 `About`/`Community`/`Resources`/`Getting Started` 等旧英文导航已消失，`#top-bar`/`#side-bar` 显示旧中文菜单。
-- 旧导航链接到的站内目标页中，只有故事页带页面级内联 CSS，已迁移；其余页面现已在新主题下（部分页面有内容级 inline `style`）。旧首页的 6 个 `fragment:front-page-*` 仍为新版式英文内容；旧中文源码保留在各页 HTML 注释里，如需迁回旧首页中文内容需另行确认。
+- 旧导航链接到的站内目标页中，只有故事页带页面级内联 CSS，已迁移；其余页面现已在新主题下（部分页面有内容级 inline `style`）。
+- 旧首页 6 个 `fragment:front-page-*` 中：header / features / artist / news-bulletin / international-branches 已回迁旧中文内容；gridcode 保持新版式 CSS（旧 CSS 不带入）。旧中文源码保留在各页 HTML 注释里。
+- 新布局独有模块按用户选择保持英文原样：声明条、Read/Discover、Gateway、Wanderers、license-box。
+- 首页样式块：438（主题）、1429（声明条）、97（toggle-sidebar）、35472（u-fp 首页布局）、204（event banner）、13742（Wanderers）、2698（INT）、103（调色覆盖）；无 `hide-ios`/`adminbright`/`interwiki` 和旧首页 CSS。
+- 旧源码保留：`start` 及 6 个旧 fragment 的旧源码仍在隐藏 HTML block iframe 中；新页面样式只来自新版式。
 
 ### 关于动态列表
 

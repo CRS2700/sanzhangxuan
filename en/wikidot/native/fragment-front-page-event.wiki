@@ -1,0 +1,17 @@
+[!-- 三丈宣 · 旧 615 首页欢迎横幅（活动/竞赛图），放在新版式（Sigma-10）的 front-page-event 区域；图片已本地化到 GitHub Pages。 --]
+[[div_ id="fp-event"]]
+[[div class="event-banner"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/old-615-welcome-banner.webp link="/scpb"]]
+[[/div]]
+[[/div]]
+
+[[module CSS]]
+#u-fp-event .event-banner img.image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+    border-radius: 0.75rem;
+    box-shadow: var(--_shadow, 0 0 0.275rem rgb(0 0 0 / 0.225));
+}
+[[/module]]

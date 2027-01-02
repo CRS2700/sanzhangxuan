@@ -1,16 +1,24 @@
-[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-news-bulletin --]
+[!-- 三丈宣 · 旧 615 网站新闻（中文），使用新版式（Sigma-10）front-page-news-bulletin 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[iftags +fragment]]
 [[include fragment:front-page-gridcode]]
 [[/iftags]]
 
 [[div_ class="site-news"]]
-++ Site News
+++ 网站新闻
 [[div_ class="placard"]]
-[[[https://scp-wiki.wikidot.com/news|Latest Issue]]] of //Site News!//
+//新的一天很高兴再次遇见你！//
 [[/div]]
 [[div class="news-snippet"]]
 +++ {$date1}
 
 {$blurb1}
+[[/div]]
+[[div class="news-snippet"]]
++++ {$date2}
+
+{$blurb2}
+[[/div]]
+[[div class="link-container"]]
+[[a class="core-link clip slider" href="/31news"]]新闻归档[[/a]]
 [[/div]]
 [[/div]]

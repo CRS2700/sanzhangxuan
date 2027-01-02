@@ -55,61 +55,57 @@
 
 [[include fragment:front-page-header]]
 
-[!-- THIS IS THE EVENT BANNER; USE THIS FOR CONTEST OR EVENT. EDIT THE FRAGMENT DIRECTLY --]
-[!--
-[[include :scp-wiki:fragment:front-page-event]]
---]
+[!-- 旧 615 首页欢迎横幅：使用新版式 front-page-event 区域 --]
+[[include fragment:front-page-event]]
 
 
 [[div id="fp-features"]]
 [[include fragment:front-page-features
-[!-- SCP FEATURE --]
-|scpslug=https://scp-wiki.wikidot.com/scp-l830
-|scptitle=SCP-L830: A Fun Day at the Beach
-[!-- ADD A SPACE AT THE END OF THE AUTHOR(S) --]
-|scpby=CaptainCape
-|scpselector=Staff
-|scpblurb=SCP-L830 is a substance visually and chemically identical to sand. Its sole distinguishing characteristic consists of its potent but extremely short-range psionic waves.
+[!-- SCP 精选 --]
+|scpslug=/scp-cn-3706
+|scptitle=灋
+|scpby=[[*user Cloud wine]] 
+|scpselector=[[*user Crices]] 
+|scpblurb=“ 平之如水，从水。𢊁所㠯觸不直者去之，从𢊁去。”
 
-[!-- TALE FEATURE --]
-|taleslug=https://scp-wiki.wikidot.com/i-work-the-night-shift-at-a-roadside-diner-ama
-|taletitle=I work the night shift at a roadside diner, AMA.
-|taleby=UnstableStrafe
-|taleselector=Staff
-|taleblurb=By the time Allie realized he'd given us around $160 in twenties, his car was gone.
+[!-- 故事 精选 --]
+|taleslug=/jibajiu001
+|taletitle=你是那个新来的吧？
+|taleby=[[*user White fantasy]] 
+|taleselector=[[*user Crices]] 
+|taleblurb=“ 我看着那条青铜器，不知是该生气还是该笑。”
 
-[!-- GOI FORMAT FEATURE --]
-|goislug=https://scp-wiki.wikidot.com/cci-49-2024
-|goititle=This Must Be The Place (Naive Melody)
-|goiby=boysaremacintown
-|goiselector=Staff
-|goiblurb=To cause minimal disturbance, Clearwater Compliance Inc. conducted their audit during the tourist off-season, where we received a troubling prophecy.
+[!-- GOI 格式 精选 --]
+|goislug=/start
+|goititle=未定
+|goiby=未定
+|goiselector=未定
+|goiblurb=未定
 
-[!-- REVIEWER'S SPOTLIGHT --]
-|rsslug=https://scp-wiki.wikidot.com/scp-9479
-|rstitle=SCP-9479: 9/11 Remembrance Day: Save Your Complex
-|rsby=popsioak
-|rsselector=badooga
-|rsblurb=SITE-516 HAS RECONNECTED TO FOUNDATION INTRANET FOLLOWING TOTAL BLACKOUT FOR FIFTEEN DAYS.  
- 
+[!-- 评论者的焦点 --]
+|rsslug=/start
+|rstitle=未定
+|rsby=未定
+|rsselector=未定
+|rsblurb=未定
 ]]
 
 [[include fragment:front-page-artist-showcase
-|artblurb=c-g-eye, SaveAsSea, Jerden
+|artblurb=未定
 
-[!-- SLIDESHOW IMAGE URLS. IF IT'S ONLY ONE IMAGE STICK IT IN ALL THREE--]
-
+[!-- 旧站艺术聚光灯未配置图片（art1/2/3url 为空）；为保留新版式的艺术图区域，这里沿用新版式默认图片，只把题注换成旧 615 中文。 --]
 |art1url= https://crs2700.github.io/sanzhangxuan/en/assets/art-c-g-eye.gif
-
 |art2url= https://crs2700.github.io/sanzhangxuan/en/assets/art-saveassea-cat.png
-
-|art3url= https://crs2700.github.io/sanzhangxuan/en/assets/art-jerden-goi.png]]
-
-[[include fragment:front-page-news-bulletin
-|date1=December 1st
-|blurb1=This month's site news features an interview with CreepyPasta Con winner TouchofMidas, a new creature feature, and a reminder for Art Exchange! Read it [https://scpwiki.com/news-12-2026 here!]
+|art3url= https://crs2700.github.io/sanzhangxuan/en/assets/art-jerden-goi.png
 ]]
 
+[[include fragment:front-page-news-bulletin
+|date1=2026年 1月 31日
+|blurb1=[*https://scp-wiki-cn.wikidot.com/site-cn-615 中分站点页] 创立，我们迈出了历史性的一步。
+
+|date2=2025年 8月 2日
+|blurb2=本站恢复运营。
+]]
 [[/div]]
 
 ----

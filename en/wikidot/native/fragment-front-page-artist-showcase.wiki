@@ -1,9 +1,6 @@
-[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-artist-showcase --]
+[!-- 三丈宣 · 旧 615 首页艺术聚光灯（中文），使用新版式（Sigma-10）front-page-artist-showcase 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[div class="box art"]]
 
-[[div_ class="box-link-container"]]]
-[[[https://scp-wiki.wikidot.com/artwork-hub|Artwork Hub]]]
-[[/div]]
 [[div_ class="art-slider"]]]
 [[div_ class="art-slide s1" style="--artwork: url({$art1url})"]]
 [[/div]]
@@ -16,7 +13,6 @@
 [[/div]]
 
 [[div class="caption clip"]]
-**Art Spotlight:**
-{$artblurb}
+**艺术聚光灯：** 本月的精选艺作作者：{$artblurb}
 [[/div]]
 [[/div]]

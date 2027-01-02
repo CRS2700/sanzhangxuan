@@ -6,6 +6,12 @@
     "mode": "create"
   },
   {
+    "page": "fragment:front-page-event",
+    "file": "fragment-front-page-event.wiki",
+    "title": "Front Page Event",
+    "mode": "create"
+  },
+  {
     "page": "fragment:front-page-header",
     "file": "fragment-front-page-header.wiki",
     "title": "Front Page Header",

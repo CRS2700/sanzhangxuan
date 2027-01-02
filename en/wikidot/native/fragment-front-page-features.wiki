@@ -1,48 +1,23 @@
-[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-features --]
+[!-- 三丈宣 · 旧 615 首页精选内容（中文），使用新版式（Sigma-10）front-page-features 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[iftags +fragment]]
 [[include fragment:front-page-gridcode]]
 [[/iftags]]
 
-
 [[div class="section-head"]]
-++ Features
-
-[[div_ class="dropdown"]]
-[# How are Features selected?]
-[[div class="dropdown-content"]]
-
-//Features// are picked every month by **[https://scp-wiki.wikidot.com/forum/c-89000/help:ideas-critique Flight Teams]**, which any users looking to improve their critique skills may sign up to be an **officer** for.
-
-//Reviewer's Spotlight// is picked by a reviewer nominated for their critiquing activities on the wiki or in official spaces.
-
-Features may also be used as prizes for [[[https://scp-wiki.wikidot.com/contest-archive|Contest]]] winners.
-
-
-[[div_ class="link-container"]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-scp-archive-iii"]]Past SCP Features[[/a]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-tale-archive-ii"]]Past Tale Features[[/a]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-goi-format-archive-ii"]]Past GoI Format Features[[/a]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/reviewers-spotlight-archive-iii"]]Past Reviewer's Spotlights[[/a]]
-[[/div]]
-[[div_ class="link-container" style="padding-block: .675rem;"]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/artist-showcase-archive"]]Past Artist Showcases[[/a]]
-[[/div]]
-
-[[/div]]
-[[/div]]
+++ 精选
 [[/div]]
 
 [[div class="featured-articles quad-dis"]]
 
 [[div class="box feature1box"]]
 [[div class="title"]]
-Featured SCP
+精选异常项目
 [[/div]]
 
 [[div class="feature"]]
 [[div_ class="feature-article"]]
-++ [[[https://scp-wiki.wikidot.com/{$scpslug}|{$scptitle}]]]
-[[span class="feature-subtitle"]]by {$scpby}[[/span]]
+++ [[[{$scpslug}|{$scptitle}]]]
+[[span class="feature-subtitle"]]由 {$scpby} 创作[[/span]]
 [[/div]]
 
 [[div class="feature-blurb"]]
@@ -50,7 +25,7 @@ Featured SCP
 [[/div]]
 
 [[div_ class="feature-select"]]
-Selected by {$scpselector}
+由 {$scpselector} 选择
 [[/div]]
 [[/div]]
 
@@ -58,13 +33,13 @@ Selected by {$scpselector}
 
 [[div class="box feature2box"]]
 [[div class="title"]]
-Featured Tale
+精选故事
 [[/div]]
 
 [[div class="feature"]]
 [[div_ class="feature-article"]]
-++ [[[https://scp-wiki.wikidot.com/{$taleslug}|{$taletitle}]]]
-[[span class="feature-subtitle"]]by {$taleby}[[/span]]
+++ [[[{$taleslug}|{$taletitle}]]]
+[[span class="feature-subtitle"]]由 {$taleby} 创作[[/span]]
 [[/div]]
 
 [[div class="feature-blurb"]]
@@ -72,22 +47,21 @@ Featured Tale
 [[/div]]
 
 [[div_ class="feature-select"]]
-Selected by {$taleselector}
+由 {$taleselector} 选择
 [[/div]]
 [[/div]]
 
 [[/div]]
-
 
 [[div class="box feature3box"]]
 [[div class="title"]]
-Featured GoI Format
+精选GOI格式
 [[/div]]
 
 [[div class="feature"]]
 [[div_ class="feature-article"]]
-++ [[[https://scp-wiki.wikidot.com/{$goislug}|{$goititle}]]]
-[[span class="feature-subtitle"]]by {$goiby}[[/span]]
+++ [[[{$goislug}|{$goititle}]]]
+[[span class="feature-subtitle"]]由 {$goiby} 创作[[/span]]
 [[/div]]
 
 [[div class="feature-blurb"]]
@@ -95,7 +69,7 @@ Featured GoI Format
 [[/div]]
 
 [[div_ class="feature-select"]]
-Selected by {$goiselector}
+由 {$goiselector} 选择
 [[/div]]
 [[/div]]
 
@@ -103,13 +77,13 @@ Selected by {$goiselector}
 
 [[div class="box feature4box"]]
 [[div class="title"]]
-Reviewer's Spotlight
+评论者的焦点
 [[/div]]
 
 [[div class="feature"]]
 [[div_ class="feature-article"]]
-++ [[[https://scp-wiki.wikidot.com/{$rsslug}|{$rstitle}]]]
-[[span class="feature-subtitle"]]by {$rsby}[[/span]]
+++ [[[{$rsslug}|{$rstitle}]]]
+[[span class="feature-subtitle"]]由 {$rsby} 创作[[/span]]
 [[/div]]
 
 [[div class="feature-blurb"]]
@@ -117,7 +91,7 @@ Reviewer's Spotlight
 [[/div]]
 
 [[div_ class="feature-select"]]
-Selected by {$rsselector}
+由 {$rsselector} 选择
 [[/div]]
 [[/div]]
 

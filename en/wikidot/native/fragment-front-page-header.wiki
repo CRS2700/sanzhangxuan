@@ -1,65 +1,48 @@
-[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-header --]
+[!-- 三丈宣 · 旧 615 首页头部内容（中文），使用新版式（Sigma-10）front-page-header 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[iftags +fragment]]
-
-[!-- EVERYTHING INSIDE THE IFTAGS IS JUST A PREVIEW -- EDIT THE VAR BLOCK BELOW IF YOU WANT TO CHANGE THE TEXT IN THE CONTEST/SURVEY MODULES --]
-
 [[include fragment:front-page-gridcode]]
-
 [[/iftags]]
 
-
-
-
-
-[!-- VAR BLOCK -- EDIT THE TEXT IN HERE IF YOU WANNA CHANGE THE TEXT, OR THE CSS MODULE BELOW IF YOU WANT TO STYLE IT. --]
-
-
 [[div_ id="fp-opener"]]
-
 [[div_ class="opener-main"]]
 [[div class="masthead-wrapper"]]
 [[div_ class="masthead" style="--_bg: var(--light); --_img: url('https://crs2700.github.io/sanzhangxuan/en/assets/masthead-scp_trans.png')"]]
 [[div_ class="line pre"]]
-WARNING: THE FOUNDATION DATABASE IS
+警告: Site-CN-615档案库是
 [[/div]]
 [[div_ class="line middle"]]
-CLASSIFIED
+高度机密
 [[/div]]
 [[div_ class="line post"]]
-UNAUTHORIZED PERSONNEL WILL BE TRACKED, LOCATED, AND DETAINED
+严禁未经授权的人员进行访问；肇事者将被监控、定位并处理
 [[/div]]
 [[/div]]
 
 [[div class="bq"]]
 
-The **SCP Foundation** is a clandestine organization dedicated to containing dangerous and incomprehensible horrors, keeping them safely from the light of day —  or so goes their mission statement.
+**你好，后来者。**
 
-Do you wish to peer beyond the Veil? [# — The last daughter of Clockwork]
+欢迎来到 Site-CN-615——时间诅咒之地。你可能需要了解一些东西……
+
 [[/div]]
 [[/div]]
 
 [[div_ class="primer link-container"]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/about-the-scp-foundation"]]About the SCP Foundation[[/a]]
-[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/universe-hub"]]Explore the Universe[[/a]]
-[[a class="core-link clip slider discord" href="https://discord.com/invite/scp"]]Discord[[/a]]
+[[a class="core-link clip slider" href="/scpb"]]背景设定[[/a]]
+[[a class="core-link clip slider" href="/guide-for-newbies"]]新手指南[[/a]]
+[[a class="core-link clip slider" href="/chat-guide"]]聊天室[[/a]]
 [[/div]]
 [[/div]]
 
 [[div class="opener-side low-weight"]]
 [[div]]
-++* Get Started
-Check out our **[[[https://scp-wiki.wikidot.com/guide-for-newcomers|Guide For Newcomers]]]**. For additional questions, see [[[https://scp-wiki.wikidot.com/faq|Frequently Asked Questions]]].
+++* 新人资讯
+查看**[[[guide-for-newbies|新手指南]]]**。如有其他问题，请参阅[[[site-rules|站点守则]]]与[[[how-to-write|如何写作]]]。
 [[/div]]
 [[div]]
-++* Join the Wiki
-Read the [[[https://scp-wiki.wikidot.com/site-rules|Site Rules]]] and [[[https://scp-wiki.wikidot.com/required-reading-hub|Required Reading]]], then apply for **[[[https://scp-wiki.wikidot.com/join|site membership]]]**.
+++* 加入网站
+阅读**[[[site-rules|站点守则]]]**，然后在**[[[system:join|加入网站]]]**申请成员资格。
 [[/div]]
 [[/div]]
 
 [[/div]]
-
-[!-- {$survey}]
-[[div_ id="fp-survey"]]
-[[a class="core-link survey-link slider" href="{$survey-link}"]][[span]]{$survey-text}[[/span]][[/a]]
-[[/div]]
-[!-- --]

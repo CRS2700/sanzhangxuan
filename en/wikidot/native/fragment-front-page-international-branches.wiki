@@ -1,23 +1,23 @@
-[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-international-branches --]
+[!-- 三丈宣 · 旧 615 首页国际分部内容（中文），使用新版式（Sigma-10）front-page-international-branches 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[div class="INT-box"]]
 [[div_ class="INT-content-wrapper"]]
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-int-full-400.png link="https://scp-int.wikidot.com"]]
 
 [[div class="INT-content"]]
-+++ Collaboration Across the World
-+++ [https://scp-int.wikidot.com/ International Translation Archive]
++++ 全球互助
++++ [https://scp-int.wikidot.com/ SCP国际翻译中心]
 
-The International Translation Archive contains SCPs, Tales, and other articles translated into English - from the various branches of the SCP Foundation writing original work in their own languages.
+SCP国际翻译中心里的档案包含翻译成英文的SCP、故事和其他文章——来自SCP基金会的各个分支机构，用他们自己的语言撰写原创作品。
 [[/div]]
 [[/div]]
-[[collapsible show="Show Branches of the SCP Foundation" hide="Branches of the SCP Foundation"]]
+[[collapsible show="+ 显示SCP基金会的官方分部" hide="- 关闭SCP基金会的官方分部"]]
 [[div class="c_international-body"]]
 
 [[div class="c_international-box"]]
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ru-new.png link="https://scpfoundation.net/"]]
 [[div class="c_international-text"]]
 [https://scpfoundation.net/ Фонд SCP]
-//Russian//
+//俄语//
 [[/div]]
 [[/div]]
 
@@ -25,7 +25,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ko-400.png link="https://scpko.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scpko.wikidot.com/ SCP 재단]
-//Korean//
+//韩语//
 [[/div]]
 [[/div]]
 
@@ -33,7 +33,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cn-400.png link="https://scp-wiki-cn.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-wiki-cn.wikidot.com/ SCP基金会]
-//Chinese//
+//中文//
 [[/div]]
 [[/div]]
 
@@ -41,7 +41,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-fr-400.png link="https://fondationscp.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://fondationscp.wikidot.com/ Fondation SCP]
-//French//
+//法语//
 [[/div]]
 [[/div]]
 
@@ -49,7 +49,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pl-400.png link="https://scp-pl.wikidot.com/main"]]
 [[div class="c_international-text"]]
 [https://scp-pl.wikidot.com/main Fundacja SCP]
-//Polish//
+//波兰语//
 [[/div]]
 [[/div]]
 
@@ -57,7 +57,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-es-400.png link="https://lafundacionscp.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://lafundacionscp.wikidot.com/ La Fundación SCP]
-//Spanish//
+//西班牙语//
 [[/div]]
 [[/div]]
 
@@ -65,7 +65,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-th-400.png link="https://scp-th.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-th.wikidot.com/ สถาบัน SCP]
-//Thai//
+//泰语//
 [[/div]]
 [[/div]]
 
@@ -73,7 +73,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-jp-400.png link="https://scp-jp.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-jp.wikidot.com/ SCP財団]
-//Japanese//
+//日语//
 [[/div]]
 [[/div]]
 
@@ -81,7 +81,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-dach-400.png link="https://scp-wiki-de.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-wiki-de.wikidot.com/ SCP auf Deutsch]
-//German//
+//德语//
 [[/div]]
 [[/div]]
 
@@ -89,7 +89,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-it-400.png link="https://fondazionescp.wikidot.com"]]
 [[div class="c_international-text"]]
 [https://fondazionescp.wikidot.com/ Fondazione SCP]
-//Italian//
+//意大利语//
 [[/div]]
 [[/div]]
 
@@ -98,7 +98,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ua-400.png link="https://scp-ukrainian.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-ukrainian.wikidot.com/ Фонд SCP]
-//Ukrainian//
+//乌克兰语//
 [[/div]]
 [[/div]]
 
@@ -106,7 +106,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pt-400.png link="https://scp-pt-br.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-pt-br.wikidot.com/ Fundação SCP]
-//Portuguese//
+//葡萄牙语//
 [[/div]]
 [[/div]]
 
@@ -114,7 +114,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cs-400.png link="https://scp-cs.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-cs.wikidot.com/ SCP Nadace]
-//Czech//
+//捷克语//
 [[/div]]
 [[/div]]
 
@@ -122,7 +122,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-zh-400.png link="https://scp-zh-tr.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-zh-tr.wikidot.com/ SCP基金會]
-//Traditional Chinese//
+//繁体中文//
 [[/div]]
 [[/div]]
 
@@ -130,7 +130,7 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-vn-400.png link="https://scp-vn.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-vn.wikidot.com/ Tổ Chức SCP]
-//Vietnamese//
+//越南语//
 [[/div]]
 [[/div]]
 
@@ -138,11 +138,14 @@ The International Translation Archive contains SCPs, Tales, and other articles t
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-id-400.png link="https://scp-id.wikidot.com/"]]
 [[div class="c_international-text"]]
 [https://scp-id.wikidot.com/ Yayasan SCP]
-//Indonesian//
+//印度尼西亚语//
 [[/div]]
 [[/div]]
 
 
+[[/div]]
+[[div class="link-container"]]
+[[a class="core-link clip slider" href="/scp"]]更多的SCP基金会分部[[/a]]
 [[/div]]
 [[/collapsible]]
 
