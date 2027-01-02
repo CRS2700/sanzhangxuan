@@ -1,185 +1,110 @@
-[[div class="side-block media" style="padding: 10px 0;"]]
-[[=]]
-[[image https://crs2700.github.io/sanzhangxuan/en/assets/social-facebook.png link="https://www.facebook.com/scpfoundation" alt="Facebook"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-twitter.png link="https://twitter.com/scpwiki" alt="Twitter"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-reddit.png link="https://www.reddit.com/r/SCP" alt="Reddit"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-instagram.png link="https://www.instagram.com/scpfoundationwiki" alt="Instagram"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-bluesky.png link="https://bsky.app/profile/scpwiki.com" alt="Bluesky"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-discord.png link="https://discord.com/invite/scp" alt="Discord"]]
-[[/=]]
-[[/div]]
-
-~~~~
-
+[!-- 三丈宣 · 旧 615 侧栏内容（中文），使用新版式（Sigma-10）side-block 结构；旧版式源码保留在页尾 HTML 注释区。 --]
 [[div class="side-block resources"]]
-
 [[div class="heading"]]
-Getting Started
+新人资讯
 [[/div]]
-
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/guide-for-newcomers|Guide for Newcomers]]]
+[[[guide-for-newbies|新手指南]]]
 [[/div]]
-
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/system:join|Join the Site]]]
+[[[system:join|加入网站]]]
 [[/div]]
-
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/contribute|Contribute]]] | [[[https://scp-wiki.wikidot.com/faq|FAQ]]]
+[[[site-rules|站点守则]]]
 [[/div]]
-
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/universe-hub|Universe Hub]]]
+[[[how-to-write|如何撰写一篇SCP]]]
 [[/div]]
-
 [[/div]]
 
 ~~~~
 
 [[div class="side-block"]]
-
+[[div class="heading"]]
+网站链接
+[[/div]]
 [[div_ class="menu-item"]]
-[/ Main] | [[[https://scp-wiki.wikidot.com/forum:start|Forum]]]
+[/ 主页]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[forum:start|讨论区]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[https://scp-wiki-cn.wikidot.com/ 中分]
+[[/div]]
+[[div_ class="menu-item"]]
+[http://scpsandboxcn.wikidot.com/scpsandboxcn-wikidot-com 简中沙盒站]
 [[/div]]
 
 [[div class="heading"]]
-SCP by Series
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/scp-series|I]]] | [[[https://scp-wiki.wikidot.com/scp-series-2|II]]] | [[[https://scp-wiki.wikidot.com/scp-series-3|III]]] | [[[https://scp-wiki.wikidot.com/scp-series-4|IV]]] | [[[https://scp-wiki.wikidot.com/scp-series-5|V]]]
+原创系列
 [[/div]]
 [[div_ class="menu-item"]]
- [[[https://scp-wiki.wikidot.com/scp-series-6|VI]]] | [[[https://scp-wiki.wikidot.com/scp-series-7|VII]]] | [[[https://scp-wiki.wikidot.com/scp-series-8|VIII]]] | [[[https://scp-wiki.wikidot.com/scp-series-9|IX]]] | [[[https://scp-wiki.wikidot.com/scp-series-10|X]]]
+[[[scp-scps|SCP]]]
 [[/div]]
-
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/lost-scp-series|Lost Series]]]
+[[[scp-int-translation-hub|故事]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[615poetry|诗词歌赋]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[contribute|创建页面]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[rp|最近新增的页面]]]
 [[/div]]
 
 [[div class="heading"]]
-Other SCP
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/scp-ex|Explained]]] | [[[https://scp-wiki.wikidot.com/joke-scps|Joke]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/scp-international|International]]]
-[[/div]]
-
-[[div class="heading"]]
-Feed
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/new-pages-feed|New Pages]]]
-[[/div]]
-
-[[div_ class="menu-item small"]]
-[[[https://scp-wiki.wikidot.com/shortest-pages-this-month|Shortest]]] | [[[https://scp-wiki.wikidot.com/top-rated-pages-this-month|Top Rated]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/system:recent-changes|Recent Changes]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/forum:recent-posts|New Forum Posts]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/lowest-rated-pages|Lowest Rated Pages]]]
-[[/div]]
-
-[[div class="heading"]]
-Stories
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/foundation-tales|Tales Hub]]] | [[[https://scp-wiki.wikidot.com/series-archive|Series]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/groups-of-interest|Groups of Interest]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/goi-formats|GoI Formats]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/canon-hub|Canon Hub]]]
-[[/div]]
-
-[[div class="heading"]]
-Discovery
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/artwork-hub|Artwork Hub]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/curated-lists|Curated Lists]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/curated-tale-series|Curated Tale Series]]]
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/tag-search|Tag Search]]]
-[[/div]]
-
-[[div class="heading"]]
-Random
-[[/div]]
-
-[[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/random:random-scp|SCP]]] | [[[https://scp-wiki.wikidot.com/random:random-tale|Tale]]] | [[[https://scp-wiki.wikidot.com/random:random-goi-format|GOI]]] | [[[https://scp-wiki.wikidot.com/random:random-art|Art]]]
+其他相关
 [[/div]]
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/random:random-page|Random Page]]]
+[[[615int|同行组织]]]
 [[/div]]
 [[div_ class="menu-item"]]
-[[[https://scp-wiki.wikidot.com/random-search|Advanced Random Search]]]
+[[[615int-2|合作伙伴]]]
+[[/div]]
 [[/div]]
 
+~~~~
+
+[[div class="side-block"]]
+[[collapsible show="管理专用" hide="管理专用"]]
+[[div_ class="menu-item"]]
+[/_admin 后台管理]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[hyyl|成员一览]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[nav:side|侧栏]]] | [[[nav:top|顶栏]]] | [[[component:theme|版式]]]
+[[/div]]
+[[/collapsible]]
+[[/div]]
+
+~~~~
+
+[[div class="side-block"]]
+[[collapsible show="标签云" hide="标签云"]]
+[[module TagCloud minFontSize="80%" maxFontSize="200%" maxColor="8,8,64" minColor="100,100,128" target="system:page-tags" limit="30"]]
+[[/collapsible]]
+[[/div]]
+
+~~~~
+
+[[div class="side-block"]]
+[[=]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/cc-by-sa.svg link="https://creativecommons.org/licenses/by-sa/3.0/deed.zh"]]
+[[size 80%]]©2023-2026 Site-CN-615
+[[/size]]
+[[size 80%]]©2019-2025 JW网站管理中枢
+[[/size]]
+[[size 80%]]©2025 永怀轩
+[[/size]]
+[[size 70%]]//一切内容公开共享//[[/size]]
+[[/=]]
 [[/div]]
 
 [[a href="##" class="close-menu"]]
 [[image https://crs2700.github.io/sanzhangxuan/en/assets/black.png style="z-index:-1; opacity: 0.3;"]]
 [[/a]]
-
-[[module CSS]]
-iframe.scpnet-interwiki-frame { height: 0; }
-
-/* Forcibly change name of AHT banned user. */
-a[href*="user:info/adminbright"] {
-  font-size: 0;
-}
- 
-a[href*="user:info/adminbright"]::before {
-    content: 'TheDuckMan';
-    font-size: .95rem;
-}
- 
-a[href*="user:info/adminbright"]:nth-child(1) img {
-  display: none
-}
- 
-a[href*="user:info/adminbright"]:nth-child(1)::before {
-  content: "";
-  width: 16px;
-  height: 16px;
-  background-image: url(https://crs2700.github.io/sanzhangxuan/en/assets/default_avatar.png), url(https://crs2700.github.io/sanzhangxuan/en/assets/karmabar.png);
-  display: inline-block;
-  background-size: contain;
-  vertical-align: -0.3em;
-  padding: 1px 9px 1px 8px;
-  background-repeat: no-repeat;
-  background-position-x: 8px, 0;
-}
-[[/module]]
-
-[!-- interwiki include omitted on test site --]
-
-[!-- interwiki-style include omitted on test site --]
