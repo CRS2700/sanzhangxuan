@@ -61,13 +61,15 @@ CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径，在 GitHub 
 
 ---
 
+---
+
 ## 英文站当前系统本地化版（2027-01-03）
 
-`en/` 目录是新的“英文站 Sigma-10 + 英文首页模块 + 三丈宣皮肤”本地化版本：
+`en/` 目录是“英文站当前 Sigma-10 + 英文首页模块 + 三丈宣皮肤”的本地化版本：
 
 - 主题：`en/css/sanzhangxuan-en.css`（英文站当前 Sigma-10 基线 + 三丈宣覆盖层）
-- 首页模块：`en/css/front-page.css`（fp-statement / toggle-sidebar / u-fp / Wanderers / INT）
-- 资源：`en/assets/`；Wikidot 页面源码：`en/wikidot/`
-- 发布地址：`https://crs2700.github.io/sanzhangxuan/en/…`
+- 首页原生源码：`en/wikidot/native/`（英文 `main` + 7 个 fragment + Wanderers + license-box + toggle-sidebar + 导航）
+- 静态回退：`en/wikidot/static/` + `en/css/front-page.css`
+- 资源：`en/assets/`；发布地址：`https://crs2700.github.io/sanzhangxuan/en/…`
 
-构建时 `build.sh` 会把 `en/` 复制到 `dist/en/`，并把 `fonts/`、`images/` 也复制到 `dist/en/` 下供 CSS 相对路径使用。使用方式与限制见 [en/README.md](en/README.md)。
+构建时 `build.sh` 会把 `en/` 复制到 `dist/en/`，并把 `fonts/`、`images/` 复制到 `dist/en/` 下供 CSS 相对路径使用。使用方式与限制见 [en/README.md](en/README.md)，页面清单见 [en/wikidot/native/pages.json](en/wikidot/native/pages.json)。

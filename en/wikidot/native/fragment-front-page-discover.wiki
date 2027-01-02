@@ -1,0 +1,185 @@
+[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-discover --]
+[[iftags +fragment]]
+[[include fragment:front-page-gridcode]]
+[[/iftags]]
+
+[[div id="fp-main"]]
+
+[[div class="core-1 core-categories quad-dis"]]
+[[div class="section-head"]]
+++ Read
+[[/div]]
+[[div class="c-scp"]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/scp-hub"]]SCP Files[[/a]]
+[[/div]]
+
+The core documents of the SCP Foundation.
+> Latest - [[[https://scp-wiki.wikidot.com/scp-series-10|SCP Series 10]]], [[[https://scp-wiki.wikidot.com/lost-scp-series|Lost Series]]]
+[[/div]]
+
+[[div class="c-tale"]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/foundation-tales"]]Tales[[/a]]
+[[/div]]
+
+Stories and miscellanies outside the usual format.
+> See also: [[[https://scp-wiki.wikidot.com/series-archive|Series Hub]]]
+[[/div]]
+
+[[div class="c-goi"]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/goi-formats"]]GoI Formats[[/a]]
+[[/div]]
+
+Different perspectives on the world, through the lens of other anomalous groups.
+> Explore [[[https://scp-wiki.wikidot.com/groups-of-interest|Groups Of Interest]]]
+[[/div]]
+
+[[div class="c-art"]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/artwork-hub"]]Artworks[[/a]]
+[[/div]]
+
+Collected galleries of the strange and beautiful.
+> See also: [[[https://scp-wiki.wikidot.com/artist-directory|Artist Directory]]]
+[[/div]]
+[[/div]]
+
+[[div class="core-2 core-categories quad-dis"]]
+[[div class="section-head"]]
+++ Discover
+[[/div]]
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/canon-hub"]]Canons[[/a]]
+[[/div]]
+
+Focused slices of the universe with its own rules and settings, often drastically different than the ones you may be familiar with.
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/curated-lists"]]Curated Lists[[/a]]
+[[/div]]
+
+Curated selections of some of the best the site has to offer.
+> See also: [[[https://scp-wiki.wikidot.com/unofficial-scp-starter-picks|SCP Starter Picks]]], [[[https://scp-wiki.wikidot.com/curated-tale-series|Curated Tale Series]]]
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/contest-archive"]]Contests[[/a]]
+[[/div]]
+
+Writing competitions, each with its own scope and theme.
+> See [[[https://scp-wiki.wikidot.com/event-calendar|Event Calendar]]]
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/random:random-page"]]Random Page[[/a]]
+[[/div]]
+> Random [[[https://scp-wiki.wikidot.com/random:random-scp|SCP]]] | [[[https://scp-wiki.wikidot.com/random:random-tale|Tale]]] | [[[https://scp-wiki.wikidot.com/random:random-goi-format|GoI Format]]] | [[[https://scp-wiki.wikidot.com/random:random-art|Artwork]]]
+[[/div]]
+[[/div]]
+
+[[div class="more-categories new"]]
+[[div_ class="section-head"]]
+++ Newest Pages
+[[/div]]
+[[module ListPages rating=">=-1" tags="-admin -unlisted -workbench" category="_default art" limit="3" order="created_at desc" separate="false"]]
+[[div_ class="new-index"]]
+%%title_linked%%[[span class="ago"]]%%created_at|%O%% ago[[/span]][[span class="author"]]by @@%%created_by%%@@[[/span]]
+[[/div]]
+[[/module]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" style="flex-basis: 100%" href="https://scp-wiki.wikidot.com/new-pages-feed"]]New Pages Feed[[/a]]
+[[/div]]
+[[/div]]
+
+[[div class="more-categories hot"]]
+[[div_ class="section-head"]]
+++ Hot Pages
+[[/div]]
+[[module ListPages rating=">=50" tags="-admin -unlisted -workbench" category="_default art" limit="3" order="random" created_at="last 30 day" separate="false"]]
+[[div_ class="new-index"]]
+%%title_linked%%[[span class="ago"]]%%created_at|%O%% ago[[/span]][[span class="author"]]by @@%%created_by%%@@[[/span]]
+[[/div]]
+[[/module]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/shortest-pages-this-month"]]Shortest This Month[[/a]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/top-rated-pages-this-month"]]Top Rated This Month[[/a]]
+[[/div]]
+[[/div]]
+
+[[/div]]
+
+-----
+
+[[div_ id="fp-gateway"]]
+
+[[div class="contribute core-categories quad-dis"]]
+[[div_ class="section-head"]]
+++ Contribute
+[[/div]]
+[[div]]
++++ [[[https://scp-wiki.wikidot.com/guide-for-reading|As a Reader]]]
+> Vote and leave a comment to let the authors know your thoughts!
+[[/div]]
+[[div]]
++++ [https://scp-wiki.wikidot.com/forum/t-9804362/ As a Reviewer]
+> See also: [[[https://scp-wiki.wikidot.com/discord-critique-flights-guide|Discord Critique Flights Guide]]]
+[[/div]]
+[[div]]
++++ [[[https://scp-wiki.wikidot.com/guide-for-writing|As a Writer]]]
+> See also: [[[https://scp-wiki.wikidot.com/authors-pages|Authors' Pages]]]
+[[/div]]
+[[div]]
++++ [[[https://scp-wiki.wikidot.com/how-to-post-your-art-to-the-scp-wiki|As an Artist]]]
+> See also: [[[https://scp-wiki.wikidot.com/art-tagging-guide|Art Tagging Guide]]]
+[[/div]]
+
+[[/div]]
+
+[[div class="informati"]]
+[[div_ class="section-head"]]
+++ Other
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/guide-hub"]]Guides[[/a]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/essay-resource-hub"]]Essays & Resources[[/a]]
+[[/div]]
+
+Info from staff and user-written resources by the community.
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/hub-hub"]]List of Hubs[[/a]]
+[[/div]]
+
+Groupings of pages with similar aspects.
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/licensing-guide"]]Licensing[[/a]]
+[[/div]]
+
+How the Wiki, its content and derivative materials are licensed.
+[[/div]]
+
+[[div]]
+[[div_ class="link-container"]]
+[[a class="core-link clip slider" href="https://scp-sandbox-3.wikidot.com/"]]Sandbox[[/a]]
+[[/div]]
+
+Where to start drafting and test syntaxes.
+[[/div]]
+
+[[/div]]
+
+[[/div]]

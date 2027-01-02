@@ -1,0 +1,258 @@
+[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-international-branches --]
+[[div class="INT-box"]]
+[[div_ class="INT-content-wrapper"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-int-full-400.png link="https://scp-int.wikidot.com"]]
+
+[[div class="INT-content"]]
++++ Collaboration Across the World
++++ [https://scp-int.wikidot.com/ International Translation Archive]
+
+The International Translation Archive contains SCPs, Tales, and other articles translated into English - from the various branches of the SCP Foundation writing original work in their own languages.
+[[/div]]
+[[/div]]
+[[collapsible show="Show Branches of the SCP Foundation" hide="Branches of the SCP Foundation"]]
+[[div class="c_international-body"]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ru-new.png link="https://scpfoundation.net/"]]
+[[div class="c_international-text"]]
+[https://scpfoundation.net/ Фонд SCP]
+//Russian//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ko-400.png link="https://scpko.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scpko.wikidot.com/ SCP 재단]
+//Korean//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cn-400.png link="https://scp-wiki-cn.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-wiki-cn.wikidot.com/ SCP基金会]
+//Chinese//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-fr-400.png link="https://fondationscp.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://fondationscp.wikidot.com/ Fondation SCP]
+//French//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pl-400.png link="https://scp-pl.wikidot.com/main"]]
+[[div class="c_international-text"]]
+[https://scp-pl.wikidot.com/main Fundacja SCP]
+//Polish//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-es-400.png link="https://lafundacionscp.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://lafundacionscp.wikidot.com/ La Fundación SCP]
+//Spanish//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-th-400.png link="https://scp-th.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-th.wikidot.com/ สถาบัน SCP]
+//Thai//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-jp-400.png link="https://scp-jp.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-jp.wikidot.com/ SCP財団]
+//Japanese//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-dach-400.png link="https://scp-wiki-de.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-wiki-de.wikidot.com/ SCP auf Deutsch]
+//German//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-it-400.png link="https://fondazionescp.wikidot.com"]]
+[[div class="c_international-text"]]
+[https://fondazionescp.wikidot.com/ Fondazione SCP]
+//Italian//
+[[/div]]
+[[/div]]
+
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ua-400.png link="https://scp-ukrainian.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-ukrainian.wikidot.com/ Фонд SCP]
+//Ukrainian//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pt-400.png link="https://scp-pt-br.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-pt-br.wikidot.com/ Fundação SCP]
+//Portuguese//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cs-400.png link="https://scp-cs.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-cs.wikidot.com/ SCP Nadace]
+//Czech//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-zh-400.png link="https://scp-zh-tr.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-zh-tr.wikidot.com/ SCP基金會]
+//Traditional Chinese//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-vn-400.png link="https://scp-vn.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-vn.wikidot.com/ Tổ Chức SCP]
+//Vietnamese//
+[[/div]]
+[[/div]]
+
+[[div class="c_international-box"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-id-400.png link="https://scp-id.wikidot.com/"]]
+[[div class="c_international-text"]]
+[https://scp-id.wikidot.com/ Yayasan SCP]
+//Indonesian//
+[[/div]]
+[[/div]]
+
+
+[[/div]]
+[[/collapsible]]
+
+[[/div]]
+
+[[module CSS]]
+.INT-box {
+    display: grid;
+    gap: 0.325rem;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    background-color: #fff;
+    padding: 1.25rem 1.875rem 1.875rem;
+    border-radius: 1.5rem;
+    border: solid 0.275rem #000;
+    box-shadow: inset 0 0 0 0.175rem #fff, inset 0 0 0 0.675rem #4b92db;
+}
+.INT-box h3 { margin: 0.125rem 0 0.325rem; }
+.INT-box h3 a { font-size: 1.5em; }
+
+.INT-content-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.325rem .625rem;
+}
+.INT-content-wrapper > a {
+    flex-basis: calc(27.5% + 1rem + 1vw);
+    max-width: 12.25rem;
+    min-width: min(100%, 10rem);
+    padding: 0 0.5rem;
+}
+.INT-content-wrapper > .INT-content {
+    flex-grow: 1;
+    flex-basis: 14rem;
+    text-align: center;
+}
+@supports (text-align-last: center) {
+    .INT-content p {
+        text-align: justify;
+        text-align-last: center;
+    }
+}
+
+.INT-box > .collapsible-block {
+    flex-basis: 100%;
+    --col-link-size: min(calc(0.325rem + 1vw), 0.825rem);
+    --col-border-width: 0.1rem;
+}
+.INT-box > .collapsible-block .collapsible-block-link {
+    width: max-content;
+    max-width: 75%;
+    text-align: center;
+    font-weight: bold;
+    font-size: var(--col-link-size);
+    margin: 0 auto;
+    display: block;
+    color: #4b92db;
+    background-color: #fff;
+    padding: 0 0.325em;
+    z-index: 1;
+}
+.INT-box > .collapsible-block .collapsible-block-folded {position: relative; z-index: 1;}
+.INT-box > .collapsible-block .collapsible-block-folded:not([style*="none"])::before {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 0; bottom: calc(var(--col-link-size)*0.5 - var(--col-border-width));
+    width: 100%; height: var(--col-border-width);
+    background-color: #4b92db;
+    z-index: -1;
+}
+.INT-box > .collapsible-block .collapsible-block-unfolded {margin: 0;}
+.INT-box > .collapsible-block .collapsible-block-unfolded-link { position: relative; z-index: 1; }
+.INT-box > .collapsible-block .collapsible-block-content {
+    border: var(--col-border-width) solid #4b92db;
+    border-radius: 0.375rem;
+    position: relative;
+    z-index: 0;
+    margin-top: calc(var(--col-link-size)*-0.5);
+    padding: 0.875rem 0.325rem 0.125rem;
+}
+
+.c_international-body {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.c_international-box {
+    font-size: 96.5%;
+}
+
+.c_international-box {
+    text-align: center;
+    flex-basis: 8.5rem;
+    flex-grow: 1;
+}
+.c_international-box a img {
+    width: 6.75rem;
+}
+.c_international-text p {
+    margin: 0 0 1.25em;
+}
+@media (max-width: 580px) {
+    .c_international-box {
+        flex-basis: 6.5rem;
+    }
+    .c_international-box a img {
+        width: 4.5rem;
+    }
+}
+[[/module]]

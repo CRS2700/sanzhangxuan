@@ -1,0 +1,16 @@
+[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-news-bulletin --]
+[[iftags +fragment]]
+[[include fragment:front-page-gridcode]]
+[[/iftags]]
+
+[[div_ class="site-news"]]
+++ Site News
+[[div_ class="placard"]]
+[[[https://scp-wiki.wikidot.com/news|Latest Issue]]] of //Site News!//
+[[/div]]
+[[div class="news-snippet"]]
++++ {$date1}
+
+{$blurb1}
+[[/div]]
+[[/div]]

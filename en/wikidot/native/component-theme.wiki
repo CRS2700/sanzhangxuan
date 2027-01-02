@@ -1,4 +1,4 @@
 [!-- 三丈宣 · 英文站当前 Sigma-10 + 三丈宣覆盖层。主题页仅负责加载 GitHub Pages 上的完整 CSS。 --]
 [[code type="css"]]
-@import url("https://crs2700.github.io/sanzhangxuan/en/css/sanzhangxuan-en.css?v=20270103-en1");
+@import url("https://crs2700.github.io/sanzhangxuan/en/css/sanzhangxuan-en.css?v=20270103-en2");
 [[/code]]

@@ -1,0 +1,22 @@
+[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-artist-showcase --]
+[[div class="box art"]]
+
+[[div_ class="box-link-container"]]]
+[[[https://scp-wiki.wikidot.com/artwork-hub|Artwork Hub]]]
+[[/div]]
+[[div_ class="art-slider"]]]
+[[div_ class="art-slide s1" style="--artwork: url({$art1url})"]]
+[[/div]]
+[[div_ class="art-slide s2" style="--artwork: url({$art2url})"]]
+[[/div]]
+[[div_ class="art-slide s3" style="--artwork: url({$art3url})"]]
+[[/div]]
+[[div_ class="art-slide s1re" style="--artwork: url({$art1url})"]]
+[[/div]]
+[[/div]]
+
+[[div class="caption clip"]]
+**Art Spotlight:**
+{$artblurb}
+[[/div]]
+[[/div]]

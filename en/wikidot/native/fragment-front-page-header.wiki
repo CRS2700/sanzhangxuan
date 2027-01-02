@@ -1,0 +1,65 @@
+[!-- 三丈宣 · 英文站当前系统本地化副本（2027-01-03） · 原始页面：fragment:front-page-header --]
+[[iftags +fragment]]
+
+[!-- EVERYTHING INSIDE THE IFTAGS IS JUST A PREVIEW -- EDIT THE VAR BLOCK BELOW IF YOU WANT TO CHANGE THE TEXT IN THE CONTEST/SURVEY MODULES --]
+
+[[include fragment:front-page-gridcode]]
+
+[[/iftags]]
+
+
+
+
+
+[!-- VAR BLOCK -- EDIT THE TEXT IN HERE IF YOU WANNA CHANGE THE TEXT, OR THE CSS MODULE BELOW IF YOU WANT TO STYLE IT. --]
+
+
+[[div_ id="fp-opener"]]
+
+[[div_ class="opener-main"]]
+[[div class="masthead-wrapper"]]
+[[div_ class="masthead" style="--_bg: var(--light); --_img: url('https://crs2700.github.io/sanzhangxuan/en/assets/masthead-scp_trans.png')"]]
+[[div_ class="line pre"]]
+WARNING: THE FOUNDATION DATABASE IS
+[[/div]]
+[[div_ class="line middle"]]
+CLASSIFIED
+[[/div]]
+[[div_ class="line post"]]
+UNAUTHORIZED PERSONNEL WILL BE TRACKED, LOCATED, AND DETAINED
+[[/div]]
+[[/div]]
+
+[[div class="bq"]]
+
+The **SCP Foundation** is a clandestine organization dedicated to containing dangerous and incomprehensible horrors, keeping them safely from the light of day —  or so goes their mission statement.
+
+Do you wish to peer beyond the Veil? [# — The last daughter of Clockwork]
+[[/div]]
+[[/div]]
+
+[[div_ class="primer link-container"]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/about-the-scp-foundation"]]About the SCP Foundation[[/a]]
+[[a class="core-link clip slider" href="https://scp-wiki.wikidot.com/universe-hub"]]Explore the Universe[[/a]]
+[[a class="core-link clip slider discord" href="https://discord.com/invite/scp"]]Discord[[/a]]
+[[/div]]
+[[/div]]
+
+[[div class="opener-side low-weight"]]
+[[div]]
+++* Get Started
+Check out our **[[[https://scp-wiki.wikidot.com/guide-for-newcomers|Guide For Newcomers]]]**. For additional questions, see [[[https://scp-wiki.wikidot.com/faq|Frequently Asked Questions]]].
+[[/div]]
+[[div]]
+++* Join the Wiki
+Read the [[[https://scp-wiki.wikidot.com/site-rules|Site Rules]]] and [[[https://scp-wiki.wikidot.com/required-reading-hub|Required Reading]]], then apply for **[[[https://scp-wiki.wikidot.com/join|site membership]]]**.
+[[/div]]
+[[/div]]
+
+[[/div]]
+
+[!-- {$survey}]
+[[div_ id="fp-survey"]]
+[[a class="core-link survey-link slider" href="{$survey-link}"]][[span]]{$survey-text}[[/span]][[/a]]
+[[/div]]
+[!-- --]

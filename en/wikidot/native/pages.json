@@ -1,0 +1,93 @@
+[
+  {
+    "page": "fragment:front-page-gridcode",
+    "file": "fragment-front-page-gridcode.wiki",
+    "title": "Front Page Gridcode",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-header",
+    "file": "fragment-front-page-header.wiki",
+    "title": "Front Page Header",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-features",
+    "file": "fragment-front-page-features.wiki",
+    "title": "Front Page Features",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-artist-showcase",
+    "file": "fragment-front-page-artist-showcase.wiki",
+    "title": "Front Page Artist Showcase",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-news-bulletin",
+    "file": "fragment-front-page-news-bulletin.wiki",
+    "title": "Front Page News Bulletin",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-discover",
+    "file": "fragment-front-page-discover.wiki",
+    "title": "Front Page Discover",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:front-page-international-branches",
+    "file": "fragment-front-page-international-branches.wiki",
+    "title": "Front Page International Branches",
+    "mode": "create"
+  },
+  {
+    "page": "fragment:wl-front-page-box",
+    "file": "fragment-wl-front-page-box.wiki",
+    "title": "Wanderers' Library Front Page Box",
+    "mode": "create"
+  },
+  {
+    "page": "component:toggle-sidebar",
+    "file": "component-toggle-sidebar.wiki",
+    "title": "Toggle Sidebar",
+    "mode": "create"
+  },
+  {
+    "page": "component:license-box",
+    "file": "component-license-box.wiki",
+    "title": "License Box",
+    "mode": "create"
+  },
+  {
+    "page": "component:license-box-end",
+    "file": "component-license-box-end.wiki",
+    "title": "License Box End",
+    "mode": "create"
+  },
+  {
+    "page": "nav:top",
+    "file": "nav-top.wiki",
+    "mode": "update"
+  },
+  {
+    "page": "nav:side",
+    "file": "nav-side.wiki",
+    "mode": "update"
+  },
+  {
+    "page": "component:theme",
+    "file": "component-theme.wiki",
+    "mode": "update"
+  },
+  {
+    "page": "start",
+    "file": "start.wiki",
+    "mode": "update"
+  },
+  {
+    "page": "sanzhangxuan-conflict-test",
+    "file": "sanzhangxuan-conflict-test.wiki",
+    "mode": "update"
+  }
+]

@@ -1,43 +1,57 @@
 # 三丈宣 · 英文站当前系统本地化版（en/）
 
-本目录实现“三丈宣不再使用 615 旧 S9 首页/模块，改用英文站当前 Sigma-10 + 英文首页模块，并做资源本地化”。
+目标：三丈宣不再使用 615 旧 S9 首页/模块，改用英文站当前 Sigma-10 + 英文首页模块，并做资源本地化；英文站页面**只读**，不做任何编辑。
+
+## 当前状态（2027-01-03）
+
+- **原生 include 版已就绪**：`en/wikidot/native/`（测试站实际使用）。
+- 英文首页 7 个 fragment、Wanderers 模板、license-box 两端、toggle-sidebar、导航、main 都使用用户下载的原始源码；只做资源/链接本地化与少量测试站适配。
+- **静态回退版**：`en/wikidot/static/start-static.wiki` + `en/css/front-page.css`（早期由渲染 DOM 生成的 `[[html]]` 快照），保留作对照/回退。
 
 ## 结构
 
-- `css/sanzhangxuan-en.css`：英文站当前 **Sigma-10** 基线（`sigma.min.css`，2027-01-02 快照，非字体资源已本地化）+ 三丈宣皮肤覆盖层（原 `sigma.css` 第 0–26 节）。
-- `css/front-page.css`：英文站首页 5 个真实内联 CSS 块本地化副本：`fp-statement`、`toggle-sidebar`（内联原组件 CSS）、`u-fp` 首页布局、Wanderers Library、`.INT-box`；末尾追加三丈宣首页调色桥接。
-- `assets/`：英文首页/导航使用的非字体图片（18 张 INT 分部 logo、社交图标、Wanderers、艺作、masthead 底图、图标等）。
-- `wikidot/`：可直接贴到 Wikidot 的页面源码：
-  - `component-theme.wiki` → 测试站 `component:theme`
-  - `start.wiki` → 测试站 `start`（主页）
-  - `nav-top.wiki` → `nav:top`
-  - `nav-side.wiki` → `nav:side`
-  - `sanzhangxuan-conflict-test.wiki` → 旧冲突测试页的停用说明
+- `css/sanzhangxuan-en.css`：英文站当前 **Sigma-10** 基线（`sigma.min.css`，2027-01-02 快照，非字体资源本地化）+ 三丈宣皮肤覆盖层（原 `sigma.css` 第 0–26 节）。
+- `css/toggle-sidebar.css`：英文 `component:toggle-sidebar` 代码块 CSS（给本地组件页的 `@import` 用）。
+- `css/front-page-overrides.css`：三丈宣首页调色桥接（在英文首页全部 CSS 之后加载）。
+- `css/front-page.css`：静态回退版用的首页模块 CSS 合集（fp-statement / toggle-sidebar / u-fp / Wanderers / INT + 调色桥接）。
+- `assets/`：英文首页/导航非字体图片（18 张 INT/机构 logo、社交图标、Wanderers、艺作、masthead 底图、头像、yuitabs 等）。
+- `wikidot/native/`：原生页面源码 + `pages.json` + 写入顺序说明。
+- `wikidot/static/`：静态快照回退版。
 
 ## GitHub Pages 地址
 
 - 主题：https://crs2700.github.io/sanzhangxuan/en/css/sanzhangxuan-en.css
-- 首页模块：https://crs2700.github.io/sanzhangxuan/en/css/front-page.css
+- 首页 overrides：https://crs2700.github.io/sanzhangxuan/en/css/front-page-overrides.css
+- toggle-sidebar：https://crs2700.github.io/sanzhangxuan/en/css/toggle-sidebar.css
+- 静态回退首页模块：https://crs2700.github.io/sanzhangxuan/en/css/front-page.css
 - 资源：https://crs2700.github.io/sanzhangxuan/en/assets/
 
-测试站直接用 `@import url("…?v=版本号")` 引入；版本号目前为 `20270103-en1`。
+版本号当前 `20270103-en2`（缓存失效用 `?v=`）。
 
-## 与英文站的对应关系
+## 英文站内联块对应
 
-- 英文首页真正内联块共 8 个：主题基础（base + Sigma-10）、nav:top（hide-ios 提示 CSS）、nav:side（adminbright/interwiki CSS）、`fp-statement`、`toggle-sidebar`、`u-fp` 首页布局、Wanderers、`.INT-box`。
-- 本目录把其中 1 个主题基础块并入 `sanzhangxuan-en.css`；`hide-ios` 与 `adminbright` 仍由 `nav-top.wiki` / `nav-side.wiki` 中的 `[[module CSS]]` 提供；其余 5 个首页块在 `front-page.css`。
-- 英文站 `nav:top` / `nav:side` 原始链接是站内相对链接；本地化后除了 “Main” 保留为测试站首页外，其余导航链接指向英文站对应页面，避免在测试站出现大量 404。
-- 英文站左侧的 interwiki 语言切换 iframe 依赖 `:scp-wiki:` 跨站 include；测试站上已省略，后续如需再加入可补 `nav:interwiki` + `component:interwiki-style`。
+英文首页 8 个真实内联块：主题基础（base+Sigma-10）、`nav:top`（hide-ios CSS）、`nav:side`（adminbright CSS）、`fp-statement`、`toggle-sidebar`、`u-fp` 首页布局、Wanderers、`.INT-box`。
 
-## 已知边界
+- 主题基础（Sigma-10）→ `css/sanzhangxuan-en.css` 前半 + 三丈宣覆盖层；
+- `nav:top` / `nav:side` 的 CSS 仍由导航页自身 `[[module CSS]]` 提供；
+- 其余 5 个首页块在原生版里由 `main`/`toggle-sidebar`/`gridcode`/`wl-front-page-box`/`international-branches` 的原生 CSS 提供；静态版则由 `front-page.css` 提供。
 
-- **字体外部依赖按要求未处理**：英文 Sigma-10 的 Inter / Font Awesome / font-bauhaus，以及 Wanderers 的 Typekit / 字族 CSS 仍走外链；三丈宣自有字体走仓库内本地字体。
-- **翻译问题搁置**：首页、导航、按钮等文字仍是英文站原文，未中文化。
-- **首页当前为渲染快照**：`start.wiki` 里的 `[[html]]` 内容取自当前英文站 `main` 的渲染 DOM（26 KB），并且 `u-fp-*` 的 `id`、ListPages 渲染结果、许可框都是静态的。原因是目前拿到的 `main.txt` 中写的是 `fp-features`/`fp-sisters`（与当前渲染不一致），且 `fragment:front-page-*` 的原始 Wiki 源码尚未全部到位。拿到原始源码后可以改成原生 `[[include]]` + ListPages/ListUsers 动态版本。
-- 首页图片资源全部指向 GitHub Pages；首页外部链接仍指向英文站页面。
+## 已按约定搁置/保留
+
+- **字体外部依赖不处理**：英文 Sigma-10 的 Inter / Font Awesome / font-bauhaus、Wanderers 的 Typekit/字族 CSS 仍走外链；三丈宣自有字体走仓库本地字体。
+- **翻译搁置**：首页、导航、按钮等仍是英文原文。
+- **英文站不编辑**：本次没有在英文站做任何编辑或保存；测试站改动只在 `site-cn-615-test.wikidot.com`。
+
+## 已知差异/边界
+
+- 原生版 Newest/Hot Pages 由测试站 ListPages 生成，显示测试站可用页面；Hot Pages 的 `rating>=50` 在测试站可能为空。静态版则显示英文站快照。
+- `component:license-box-backend` 英文原始源码未在本次下载中；许可框前端按英文首页渲染重建，引用文字为英文 Main 的静态引用。
+- `nav:top`/`nav:side` 的站内链接除 `Main` 外都指向英文站；避免测试站 404；后续可批量替换成 615 站内链接。
+- 英文站左侧 interwiki 语言切换依赖 `:scp-wiki:nav:interwiki` / `component:interwiki-style` 跨站 include，测试站省略；后续需要可补。
+- 三丈宣覆盖层沿用原 `sigma.css` 第 0–26 节；在英文首页上叠加了 `front-page-overrides.css` 的调色桥接。
 
 ## 许可与来源
 
 - Sigma-10 主题及英文站首页模块代码、图标、图片来自 SCP Wiki（CC BY-SA 3.0）。
 - 三丈宣皮肤覆盖层：本仓库原 `sigma.css` 之后半部分。
-- 详细来源核对：`D:\版式\英文首页内联来源与三丈宣迁移清单.md`。
+- 来源核对：`D:\版式\英文首页内联来源与三丈宣迁移清单.md`；本目录 `en/README.md` 与 `en/wikidot/native/`。

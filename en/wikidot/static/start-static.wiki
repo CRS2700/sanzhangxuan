@@ -1,5 +1,5 @@
 [[module CSS]]
-@import url("https://crs2700.github.io/sanzhangxuan/en/css/front-page.css?v=20270103-en1");
+@import url("https://crs2700.github.io/sanzhangxuan/en/css/front-page.css?v=20270103-en2");
 [[/module]]
 
 [!-- 三丈宣 · 英文站当前首页（2027-01-03 快照） · 本地化版 --]
