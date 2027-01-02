@@ -1466,3 +1466,37 @@ div#u-adult-warning {
 		margin-right: 0;
 	}
 }
+
+/* ============================================================
+   26. 宣纸纹理上下镜像交替（2027-01-02 确认）
+   - body 继续平铺原图；body::after 叠加垂直翻转图，并用
+     mask 按每 100vh 交替显示：偶数带原图、奇数带镜像图。
+   - 接缝处原图底边与镜像图底边是同一行纹理，不会跳变；
+     效果是竖向镜像平铺，不是把两张图拼成一张。
+   - 需要两张 PNG：xuanzhi-paper.png 与 xuanzhi-mirror-paper.png。
+   ============================================================ */
+body {
+	position: relative;
+	isolation: isolate;
+}
+body::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background-color: transparent;
+	background-image:
+		linear-gradient(rgba(206, 176, 128, 0.28), rgba(206, 176, 128, 0.28)),
+		url("../assets/img/xuanzhi-mirror-paper.png");
+	background-position: center top, center top;
+	background-size: auto 100vh, auto 100vh;
+	background-repeat: repeat, repeat;
+	background-attachment: scroll, scroll;
+	-webkit-mask-image: repeating-linear-gradient(to bottom, transparent 0 100vh, #000 100vh 200vh);
+	mask-image: repeating-linear-gradient(to bottom, transparent 0 100vh, #000 100vh 200vh);
+	-webkit-mask-size: 100% 100%;
+	mask-size: 100% 100%;
+	-webkit-mask-repeat: no-repeat;
+	mask-repeat: no-repeat;
+}

@@ -107,3 +107,6 @@
 - `js/preview.js` 只用于本地演示交互，不替代真实 Wikidot 的 YUI、折叠模块与评分模块；真实站点中这些交互由 Wikidot 脚本提供，样式结构保持一致。
 - `wikidot-base.css` 中少量旧编辑器/进度条的相对图片引用（如上传进度、YUI 编辑器图标）没有随附，仅涉及截图里未使用的系统界面，不影响本页模块显示。
 - 如果要把三丈宣皮肤合并回正式主题：把 `sanzhangxuan.css` 的规则合并进 `sigma10/3zxp.css`（或站点 `component:theme`），并把 `../assets/...` 路径改成 Wikidot 附件实际 URL（例如 `http://站点/local--files/component:theme/...`）。
+
+>
+> **上下镜像交替（第 26 节，2027-01-02 确认）**：新增 `xuanzhi-mirror-paper.png`（1920×1080，原宣纸图的垂直翻转）。`body` 继续平铺原图；`body::after` 再平铺镜像图，并用 `mask-image: repeating-linear-gradient(...)` 只在第 2、4、6… 个 `100vh` 带显示镜像图。接缝处原图底边与镜像图底边是同一行纹理，所以不会跳变；效果是竖向镜像平铺，不是拼接成一张图。已带 `-webkit-` 前缀，桌面/手机均生效；两张图会各自加载一次。可用本地 `镜像交替平铺预览.html` 对比。

@@ -56,3 +56,5 @@ CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径，在 GitHub 
 - **缓存提示**：GitHub Pages 的 CSS 有约 10 分钟浏览器缓存；在 Wikidot 里测试新版本时，可在 `@import` 地址后加 `?v=版本号` 立即生效。
 - `demo/` 保留本地开发版的三张样式表结构。
 - 字体文件授权见 `fonts/README.md`；主题部分沿用 Sigma 的 CC BY-SA 3.0。
+
+- **上下镜像交替（第 26 节，2027-01-02 确认）**：新增 `images/xuanzhi-mirror-paper.png`（1920×1080，原宣纸图的垂直翻转）。`body` 平铺原图，`body::after` 叠加镜像图并用 `mask-image` 按每 100vh 交替显示（偶数带原图、奇数带镜像图）；接缝处两张图是同一行纹理，因此不跳变。桌面与手机均生效，带 `-webkit-` 前缀。
