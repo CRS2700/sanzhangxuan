@@ -6,7 +6,7 @@
 
 - **原生 include 版已就绪**：`en/wikidot/native/`（测试站实际使用）。
 - 首页沿用英文站的模块结构（fragment + `main`）；其中旧站有对应的模块（header / 欢迎横幅 / features / artist / news / INT）已回填旧 615 中文内容和图片。
-- **新布局独有模块保持英文原样**：声明条、Read/Discover、Gateway、Wanderers、license-box。
+- **顶部两条声明条已按需求注释停用**（`start` 中整段注释）；其余新布局独有模块 Read/Discover、Gateway、Wanderers、license-box 保持英文原样。
 - 导航与故事页已改为**旧 615 中文内容 + 新版式结构/组件**；英文原始导航参考副本保留在 `en/wikidot/reference/`。
 - 首页侧栏已改为**默认展开、带背景**（与 `sanzhangxuan-conflict-test` 一致）：`start` 中注释停用 `component:toggle-sidebar`，不再加载 `toggle-sidebar.css`。
 - **静态回退版**：`en/wikidot/static/start-static.wiki` + `en/css/front-page.css`（早期由渲染 DOM 生成的 `[[html]]` 快照），保留作对照/回退。
@@ -43,7 +43,7 @@
 ## 已按约定搁置/保留
 
 - **字体外部依赖不处理**：英文 Sigma-10 的 Inter / Font Awesome / font-bauhaus、Wanderers 的 Typekit/字族 CSS 仍走外链；三丈宣自有字体走仓库本地字体。
-- **翻译/语言**：旧站对应模块（header / 欢迎横幅 / 精选 / 艺术题注 / 新闻 / INT）、顶栏、侧栏、故事页为中文；新布局独有模块（声明条 / Read·Discover / Gateway / Wanderers / license-box）按确认保留英文原文。
+- **翻译/语言**：旧站对应模块（header / 欢迎横幅 / 精选 / 艺术题注 / 新闻 / INT）、顶栏、侧栏、故事页为中文；顶部两条声明条已注释停用；其余新布局独有模块（Read·Discover / Gateway / Wanderers / license-box）按确认保留英文原文。
 - **英文站不编辑**：本次没有在英文站做任何编辑或保存；测试站改动只在 `site-cn-615-test.wikidot.com`。
 
 ## 已知差异/边界
@@ -73,7 +73,7 @@
 - `fragment:front-page-news-bulletin`：新增大致两条新闻结构（`date1/blurb1`、`date2/blurb2`）+ 新闻归档链接 `/31news`；旧新闻文案与日期从 `start` 传入。
 - `fragment:front-page-artist-showcase`：题注改为旧中文“艺术聚光灯：本月的精选艺作作者：未定”；去掉英文 `Artwork Hub` 链接；沿用新版式默认艺术图。
 - `fragment:front-page-international-branches`：旧中文“全球互助 / SCP国际翻译中心”文案、旧折叠标题、中文语言标签（俄语/韩语/中文…）；16 个分部 logo 使用新版式本地化资源，并保留“更多的SCP基金会分部”链接。
-- `start`：启用 `fragment:front-page-event`；features / artist / news 传入旧中文参数；其余新布局独有模块保持英文原样。
+- `start`：启用 `fragment:front-page-event`；features / artist / news 传入旧中文参数；顶部两条声明横幅已注释停用；其余新布局独有模块保持英文原样。
 - 所有旧 fragment 的旧源码（含旧 CSS）仍隔离在各自页面页尾 `[[html]]` 注释/隐藏 iframe；新版式页面只加载新版式 CSS。
 
 ## 许可与来源

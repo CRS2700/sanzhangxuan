@@ -23,7 +23,7 @@
   - `fragment:front-page-artist-showcase`：旧中文题注；旧站未配置图片，沿用新版式默认艺术图；
   - `fragment:front-page-news-bulletin`：旧 615 两条新闻 + 新闻归档；
   - `fragment:front-page-international-branches`：旧中文 INT 文字、中文语言标签、新版式本地化 logo；
-  - **英文站独有的新模块保持英文原样**：声明条、`fragment:front-page-discover`（Read/Discover/网关）、Wanderers 框、license-box；
+  - **顶部两条声明横幅已在 `start` 中注释停用**；其余英文站独有的新模块保持英文原样：`fragment:front-page-discover`（Read/Discover/网关）、Wanderers 框、license-box；
   - 隐藏缩略图、Wanderers logo、feature 艺术图改为 GitHub Pages 本地资源；
   - 末尾追加 `front-page-overrides.css` 的导入，让三丈宣调色覆盖最后加载。
 - `fragment-front-page-gridcode.wiki` = 英文 `fragment:front-page-gridcode`（`[[module CSS]]` 原样，36521 字符）。
@@ -61,8 +61,8 @@
 - 首页侧栏显示方式：`start` 已注释停用 `component:toggle-sidebar`，不再加载 `toggle-sidebar.css`；侧栏默认展开、保留背景，与 `sanzhangxuan-conflict-test` 的 `#side-bar` 一致（不再默认收起/无背景浮层）。
 - 旧导航链接到的站内目标页中，只有故事页带页面级内联 CSS，已迁移；其余页面现已在新主题下（部分页面有内容级 inline `style`）。
 - 旧首页 6 个 `fragment:front-page-*` 中：header / features / artist / news-bulletin / international-branches 已回迁旧中文内容；gridcode 保持新版式 CSS（旧 CSS 不带入）。旧中文源码保留在各页 HTML 注释里。
-- 新布局独有模块按用户选择保持英文原样：声明条、Read/Discover、Gateway、Wanderers、license-box。
-- 首页样式块：438（主题）、1429（声明条）、35472（u-fp 首页布局）、204（event banner）、13742（Wanderers）、2698（INT）、103（调色覆盖）；`toggle-sidebar`、`hide-ios`/`adminbright`/`interwiki` 和旧首页 CSS 均不加载。
+- 顶部两条声明横幅已按需求在 `start` 中整段注释停用；其余新布局独有模块（Read/Discover、Gateway、Wanderers、license-box）按用户选择保持英文原样。
+- 首页样式块：438（主题）、1429（声明条 CSS，横幅已注释但 CSS 仍保留）、35472（u-fp 首页布局）、204（event banner）、13742（Wanderers）、2698（INT）、103（调色覆盖）；`toggle-sidebar`、`hide-ios`/`adminbright`/`interwiki` 和旧首页 CSS 均不加载。
 - 旧源码保留：`start` 及 6 个旧 fragment 的旧源码仍在隐藏 HTML block iframe 中；新页面样式只来自新版式。
 
 ### 关于动态列表

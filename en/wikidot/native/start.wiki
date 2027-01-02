@@ -40,6 +40,7 @@
 .fp-statement { margin-bottom: 1.5em;}
 [[/module]]
 
+[!-- 三丈宣：首页顶部两条声明横幅已按需求注释停用（取消本注释即可恢复）
 [[div_ class="fp-statement"]]
 [[a class="core-link survey-link slider" href="https://scpwiki.com/statement-on-neon-film"]][[span class="i-icon"]]Info[[/span]][[span class="i-text"]]⟪ __Statement regarding the announced NEON SCP film__ ⟫[[/span]][[/a]]
 [[/div]]
@@ -47,6 +48,7 @@
 [[div_ class="fp-statement"]]
 [[a class="core-link survey-link slider" href="https://scpwiki.com/statement-on-vhs-film"]][[span class="i-icon"]]Info[[/span]][[span class="i-text"]]⟪ __Statement regarding the announced //V/H/S: SCP// film__ ⟫[[/span]][[/a]]
 [[/div]]
+--]
 
 [!-- 三丈宣：停用 component:toggle-sidebar，首页侧栏改为默认展开并保留背景，与 sanzhangxuan-conflict-test 一致；如需恢复折叠侧栏，重新加入该 include。 --]
 [[include fragment:front-page-gridcode]]
