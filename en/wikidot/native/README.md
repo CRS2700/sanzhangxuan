@@ -39,7 +39,7 @@
 
 ## 测试站实际状态（2027-01-03）
 
-- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面中的 15 个（`sanzhangxuan-conflict-test` 改版见下）。
+- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面（2027-01-03 完成，包括 `sanzhangxuan-conflict-test` 的停用改版）。
 - 更新已有页面时，**旧 615 源码没有删除**：全部保留在页面末尾的 `[[html]]` + `<!-- ... -->` 注释区，渲染时由 Wikidot 放进隐藏的 HTML block iframe。
 - `start` 的旧 615 源码里含 `[[include ...]]`；为防止 Wikidot 在 HTML 框内继续解析旧 include，已在保留区把所有 `[[` 的中间加入零宽空格（U+200B）。旧代码仍完整存在，但如需重新启用需去掉这些零宽字符。
 - `component:theme` 的旧 70KB 主题源码保留在 HTML 注释中；`/component:theme/code/1` 现在返回新的 `@import`，旧主题仍可通过 `/component:theme/code/2` 取到。
@@ -55,3 +55,8 @@
 ### 关于 license-box
 
 - 英文 `component:license-box-backend` 原始源码不在本次下载中，因此本地 license-box 的前端是根据英文首页当前渲染结果重建的；引用行是英文 Main 的静态引用。
+
+### 关于 `sanzhangxuan-conflict-test`
+
+- 旧冲突测试页已停用：页首保留说明与主页/主题/导航链接；旧内容与旧 `@import` 全部保留在页尾 HTML 注释中（`[[` 已加零宽字符防止解析）。
+- 实测该页不再加载旧的 `css/sigma.min.css`，也不渲染旧首页内容。
