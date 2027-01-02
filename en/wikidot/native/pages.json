@@ -89,5 +89,11 @@
     "page": "sanzhangxuan-conflict-test",
     "file": "sanzhangxuan-conflict-test.wiki",
     "mode": "update"
+  },
+  {
+    "page": "scp-int-translation-hub",
+    "file": "scp-int-translation-hub.wiki",
+    "title": "故事",
+    "mode": "update"
   }
 ]
