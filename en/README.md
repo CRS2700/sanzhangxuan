@@ -8,6 +8,7 @@
 - 首页沿用英文站的模块结构（fragment + `main`）；其中旧站有对应的模块（header / 欢迎横幅 / features / artist / news / INT）已回填旧 615 中文内容和图片。
 - **新布局独有模块保持英文原样**：声明条、Read/Discover、Gateway、Wanderers、license-box。
 - 导航与故事页已改为**旧 615 中文内容 + 新版式结构/组件**；英文原始导航参考副本保留在 `en/wikidot/reference/`。
+- 首页侧栏已改为**默认展开、带背景**（与 `sanzhangxuan-conflict-test` 一致）：`start` 中注释停用 `component:toggle-sidebar`，不再加载 `toggle-sidebar.css`。
 - **静态回退版**：`en/wikidot/static/start-static.wiki` + `en/css/front-page.css`（早期由渲染 DOM 生成的 `[[html]]` 快照），保留作对照/回退。
 
 ## 结构
@@ -52,6 +53,7 @@
 - `nav:top`/`nav:side` 的站内链接已改为测试站相对链接；旧 `/story` 在测试站是 404，因此“故事”统一指向 `/scp-int-translation-hub`。英文原始导航仍保存在 `en/wikidot/reference/`。
 - 英文站左侧 interwiki 语言切换依赖 `:scp-wiki:nav:interwiki` / `component:interwiki-style` 跨站 include，测试站省略；后续需要可补。
 - 三丈宣覆盖层沿用原 `sigma.css` 第 0–26 节；在英文首页上叠加了 `front-page-overrides.css` 的调色桥接。
+- 首页侧栏使用新版式 `#side-bar` 的默认布局；`component:toggle-sidebar` 仅保留组件页和 CSS 供以后恢复，首页未 include，不再出现默认收起/透明浮层。
 - 旧首页 6 个 `fragment:front-page-*` 中，header / features / artist / news-bulletin / international-branches 已回迁旧中文内容；gridcode 保持新版式 CSS（旧 CSS 不带入）。旧源码仍保留在各页 HTML 注释/隐藏 iframe 中。
 - 旧站艺术聚光灯未配置图片（旧 `art1/2/3url` 为空，题注“未定”）；新版式艺术区沿用英文站默认艺术图，只把题注换成旧中文。
 - 旧首页底部的 Sigma-9 授权说明没有直接搬入（新版式使用 Sigma-10）；新版式 license-box 为英文并保留。

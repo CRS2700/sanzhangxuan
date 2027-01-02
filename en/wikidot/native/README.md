@@ -33,7 +33,7 @@
 - `fragment-front-page-international-branches.wiki` = 旧 615 中文 INT 内容 + 新版式 INT 结构和 INT CSS；16 个分部 logo 用新版式本地化资源，新增印度尼西亚语；旧源码保留在页尾 HTML 注释。
 - `fragment-front-page-event.wiki` = 新建：旧 615 欢迎横幅图放入新版式 `#fp-event` 区域；图为 `en/assets/old-615-welcome-banner.webp`（由旧 8.26MB PNG 压成 2,000×900 WebP，111,616 B）；模块只含新版式 CSS。
 - `fragment-wl-front-page-box.wiki` = 英文原始 Wanderers 模板（保留 `css=--` / `div=--` 的原始条件结构）；3 张背景图与 logo 本地化；字体 @import 保留外链。
-- `component-toggle-sidebar.wiki` = 英文原始组件；`[[module CSS]]` 的 `@import` 改到 `en/css/toggle-sidebar.css`。
+- `component-toggle-sidebar.wiki` = 英文原始组件；`[[module CSS]]` 的 `@import` 改到 `en/css/toggle-sidebar.css`。**首页已不 include 该组件**（`start` 中已注释停用），首页侧栏因此默认展开、保留背景，与 `sanzhangxuan-conflict-test` 一致；组件页保留，可随时恢复。
 - `component-license-box.wiki` = 本地重建的 license-box 前端（英文 `component:license-box-backend` 原始源码本次未提供，折叠框/引用行/说明文字按英文首页渲染结果重建；许可条目仍由 `main` 的 `[[<]]` 块传入）。
 - `component-license-box-end.wiki` = 英文原始 `component:license-box-end`（去掉复制时混入的页脚文本）。
 - `nav-top.wiki` / `nav-side.wiki` = **旧 615 中文导航内容 + 新版式结构**（`top-bar`/`mobile-top-bar`、`side-block`/`heading`/`menu-item`/`collapsible-block`）；站内链接改为测试站相对链接，`故事` → `/scp-int-translation-hub`（旧 `/story` 在测试站 404），`主页` → `/`；CC 徽章与遮罩走 GitHub Pages。旧的 `hide-ios`/`adminbright`/`interwiki` CSS、旧内联底色和旧图标均不带入新页面。英文原始导航参考副本放在 `en/wikidot/reference/nav-top-en.wiki`、`nav-side-en.wiki`。
@@ -58,10 +58,11 @@
 - `component:license-box` 已改为纯 Wiki 段落（不再出现转义 `<p>`）；`license-box-end` 原始文件混入的页脚文本已去掉。
 - 测试站实测：`/start` 只出现 1 个 `u-fp-opener`，没有 `winter-contest-banner`、`.grid`、`.newsbox`、`alertbar` 等旧类名；旧 615 内容以新版式模块显示（中文警告头、欢迎横幅图、精选、艺术题注、两条新闻、INT）。
 - 顶栏/侧栏已迁回旧 615 中文内容；`/start` 上英文 `About`/`Community`/`Resources`/`Getting Started` 等旧英文导航已消失，`#top-bar`/`#side-bar` 显示旧中文菜单。
+- 首页侧栏显示方式：`start` 已注释停用 `component:toggle-sidebar`，不再加载 `toggle-sidebar.css`；侧栏默认展开、保留背景，与 `sanzhangxuan-conflict-test` 的 `#side-bar` 一致（不再默认收起/无背景浮层）。
 - 旧导航链接到的站内目标页中，只有故事页带页面级内联 CSS，已迁移；其余页面现已在新主题下（部分页面有内容级 inline `style`）。
 - 旧首页 6 个 `fragment:front-page-*` 中：header / features / artist / news-bulletin / international-branches 已回迁旧中文内容；gridcode 保持新版式 CSS（旧 CSS 不带入）。旧中文源码保留在各页 HTML 注释里。
 - 新布局独有模块按用户选择保持英文原样：声明条、Read/Discover、Gateway、Wanderers、license-box。
-- 首页样式块：438（主题）、1429（声明条）、97（toggle-sidebar）、35472（u-fp 首页布局）、204（event banner）、13742（Wanderers）、2698（INT）、103（调色覆盖）；无 `hide-ios`/`adminbright`/`interwiki` 和旧首页 CSS。
+- 首页样式块：438（主题）、1429（声明条）、35472（u-fp 首页布局）、204（event banner）、13742（Wanderers）、2698（INT）、103（调色覆盖）；`toggle-sidebar`、`hide-ios`/`adminbright`/`interwiki` 和旧首页 CSS 均不加载。
 - 旧源码保留：`start` 及 6 个旧 fragment 的旧源码仍在隐藏 HTML block iframe 中；新页面样式只来自新版式。
 
 ### 关于动态列表

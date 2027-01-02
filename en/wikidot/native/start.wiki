@@ -48,7 +48,7 @@
 [[a class="core-link survey-link slider" href="https://scpwiki.com/statement-on-vhs-film"]][[span class="i-icon"]]Info[[/span]][[span class="i-text"]]⟪ __Statement regarding the announced //V/H/S: SCP// film__ ⟫[[/span]][[/a]]
 [[/div]]
 
-[[include component:toggle-sidebar]]
+[!-- 三丈宣：停用 component:toggle-sidebar，首页侧栏改为默认展开并保留背景，与 sanzhangxuan-conflict-test 一致；如需恢复折叠侧栏，重新加入该 include。 --]
 [[include fragment:front-page-gridcode]]
 
 [!-- THIS IS THE HEADER: IT HAS THE CLASSIFIED HEADER, AND THE SURVEY LINK. PLEASE USE THE APPROPRIATE TOGGLES: survey, survey-link, survey-text. --]
