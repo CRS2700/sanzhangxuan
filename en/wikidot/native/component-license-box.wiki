@@ -2,7 +2,8 @@
      折叠框、引用行与说明文字依据英文首页当前渲染结果重建，其余许可条目仍由 main 的 [[<]] 块传入。 --]
 [[div class="licensebox"]]
 [[collapsible show="‡ Licensing / Citation" hide="‡ Hide Licensing / Citation"]]
-<p>Cite this page as:</p>
+Cite this page as:
+
 > "[[[https://scp-wiki.wikidot.com/main|Main]]]" by The SCP Foundation Wiki, from the [[[https://scpwiki.com/|SCP Wiki]]]. Source: [[[https://scpwiki.com/main|https://scpwiki.com/main]]]. Licensed under [[[https://creativecommons.org/licenses/by-sa/3.0/|CC BY-SA]]].
 
-<p>For information on how to use this component, see the [[[https://scp-wiki.wikidot.com/component:license-box|License Box component]]]. To read about licensing policy, see the [[[https://scp-wiki.wikidot.com/licensing-guide|Licensing Guide]]].</p>
+For information on how to use this component, see the [[[https://scp-wiki.wikidot.com/component:license-box|License Box component]]]. To read about licensing policy, see the [[[https://scp-wiki.wikidot.com/licensing-guide|Licensing Guide]]].

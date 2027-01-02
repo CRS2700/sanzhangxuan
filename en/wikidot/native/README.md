@@ -36,3 +36,22 @@
 - 原生版的 Newest Pages / Hot Pages 由 `[[module ListPages]]` 生成，所以会显示**测试站自己的**页面（如果 rating/tag 不满足条件则为空），不再显示英文站的静态列表。
 - 原生版 footer 许可框的引用文字为英文 Main 的静态引用，不是英文站上的 ListPages 动态引用（后端源码未提供）。
 - 其余首页模块、字体、图片、三丈宣覆盖与静态版一致。
+
+## 测试站实际状态（2027-01-03）
+
+- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面中的 15 个（`sanzhangxuan-conflict-test` 改版见下）。
+- 更新已有页面时，**旧 615 源码没有删除**：全部保留在页面末尾的 `[[html]]` + `<!-- ... -->` 注释区，渲染时由 Wikidot 放进隐藏的 HTML block iframe。
+- `start` 的旧 615 源码里含 `[[include ...]]`；为防止 Wikidot 在 HTML 框内继续解析旧 include，已在保留区把所有 `[[` 的中间加入零宽空格（U+200B）。旧代码仍完整存在，但如需重新启用需去掉这些零宽字符。
+- `component:theme` 的旧 70KB 主题源码保留在 HTML 注释中；`/component:theme/code/1` 现在返回新的 `@import`，旧主题仍可通过 `/component:theme/code/2` 取到。
+- 更新已有 fragment 时，旧 fragment 源码保留在各页末尾；新 fragment 引入的旧代码块会成为隐藏 iframe，不参与页面样式计算。
+- `component:license-box` 已改为纯 Wiki 段落（不再出现转义 `<p>`）；`license-box-end` 原始文件混入的页脚文本已去掉。
+- 测试站实测：`/start` 只出现 1 个 `u-fp-opener`，没有 `winter-contest-banner`、`.grid`、`.newsbox`、旧中文新闻；首页 26 个 `<img>` 全部为 GitHub Pages 本地图；仅保留字体外部依赖。
+
+### 关于动态列表
+
+- Newest Pages 由测试站 `[[module ListPages]]` 生成，所以显示测试站自己的最近页面（如 `Sanzhangxuan Conflict Test`、`临江仙·忆旧` 等）。
+- Hot Pages 沿用英文站条件 `rating=">=50"`，测试站暂无满足条件的页面，因此列表为空；这是测试站内容/评分状态造成，不是模块损坏。可增加评分、调整 `fragment:front-page-discover` 里的过滤器或先保留为空。
+
+### 关于 license-box
+
+- 英文 `component:license-box-backend` 原始源码不在本次下载中，因此本地 license-box 的前端是根据英文首页当前渲染结果重建的；引用行是英文 Main 的静态引用。
