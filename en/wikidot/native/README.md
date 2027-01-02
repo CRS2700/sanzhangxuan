@@ -8,6 +8,7 @@
 2. 再更新 `component:theme`、`nav:top`、`nav:side`。
 3. 然后更新 `start`（主页）。
 4. 最后把 `sanzhangxuan-conflict-test` 改成停用说明（可选）。
+5. 可选：把旧故事页 `scp-int-translation-hub` 改造成新版式（源码见 `scp-int-translation-hub.wiki`；旧源码保留在页尾 HTML 注释）。
 
 ## 页面清单
 
