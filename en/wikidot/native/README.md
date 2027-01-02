@@ -28,8 +28,9 @@
 - `component-toggle-sidebar.wiki` = 英文原始组件；`[[module CSS]]` 的 `@import` 改到 `en/css/toggle-sidebar.css`。
 - `component-license-box.wiki` = 本地重建的 license-box 前端（英文 `component:license-box-backend` 原始源码本次未提供，折叠框/引用行/说明文字按英文首页渲染结果重建；许可条目仍由 `main` 的 `[[<]]` 块传入）。
 - `component-license-box-end.wiki` = 英文原始 `component:license-box-end`（去掉复制时混入的页脚文本）。
-- `nav-top.wiki` / `nav-side.wiki` = 英文原始导航；`nav:side` 的 logo/黑色遮罩/`adminbright` CSS 图片本地化；移除 `:scp-wiki:nav:interwiki` 与 `:scp-wiki:component:interwiki-style` 两个跨站 include；站内链接改为英文站绝对 URL（`Main` 保留测试站根路径）。
+- `nav-top.wiki` / `nav-side.wiki` = **旧 615 中文导航内容 + 新版式结构**（`top-bar`/`mobile-top-bar`、`side-block`/`heading`/`menu-item`/`collapsible-block`）；站内链接改为测试站相对链接，`故事` → `/scp-int-translation-hub`（旧 `/story` 在测试站 404），`主页` → `/`；CC 徽章与遮罩走 GitHub Pages。旧的 `hide-ios`/`adminbright`/`interwiki` CSS、旧内联底色和旧图标均不带入新页面。英文原始导航参考副本放在 `en/wikidot/reference/nav-top-en.wiki`、`nav-side-en.wiki`。
 - `component-theme.wiki` = 只载入 `en/css/sanzhangxuan-en.css`（英文当前 Sigma-10 + 三丈宣覆盖层）。
+- `scp-int-translation-hub.wiki` = 旧 615 故事页中文内容改用新版式 `content-panel` / `blockquote` / 原生 `toc`；旧页面完整源码（含 5KB 页面级 `[[module CSS]]`、`.canon-block`、`.info-wrapper`、activity-marker include）保留在页尾 HTML 注释；logo 本地化到 `en/assets/scp-logo-signature.png`。
 
 ## 与静态回退版的差异
 
@@ -39,13 +40,17 @@
 
 ## 测试站实际状态（2027-01-03）
 
-- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面（2027-01-03 完成，包括 `sanzhangxuan-conflict-test` 的停用改版）。
+- 已在 `site-cn-615-test.wikidot.com` 写入上述 16 个页面（2027-01-03 完成，包括 `sanzhangxuan-conflict-test` 的停用改版），并把旧故事页 `scp-int-translation-hub` 改造成新版式。
 - 更新已有页面时，**旧 615 源码没有删除**：全部保留在页面末尾的 `[[html]]` + `<!-- ... -->` 注释区，渲染时由 Wikidot 放进隐藏的 HTML block iframe。
 - `start` 的旧 615 源码里含 `[[include ...]]`；为防止 Wikidot 在 HTML 框内继续解析旧 include，已在保留区把所有 `[[` 的中间加入零宽空格（U+200B）。旧代码仍完整存在，但如需重新启用需去掉这些零宽字符。
 - `component:theme` 的旧 70KB 主题源码保留在 HTML 注释中；`/component:theme/code/1` 现在返回新的 `@import`，旧主题仍可通过 `/component:theme/code/2` 取到。
 - 更新已有 fragment 时，旧 fragment 源码保留在各页末尾；新 fragment 引入的旧代码块会成为隐藏 iframe，不参与页面样式计算。
+- 旧顶栏/侧栏源码保留在 `nav:top` / `nav:side` 页尾 HTML 注释区（渲染为隐藏 iframe）；已实测首页 `<style>` 不再出现 `hide-ios`、`adminbright`、`interwiki`，旧 CSS 只在隐藏 iframe 内部。
+- 旧故事页源码保留在 `scp-int-translation-hub` 页尾 HTML 注释区；新页面只加载新主题，旧 5KB 内联 CSS 与 activity-marker include 不再运行。
 - `component:license-box` 已改为纯 Wiki 段落（不再出现转义 `<p>`）；`license-box-end` 原始文件混入的页脚文本已去掉。
 - 测试站实测：`/start` 只出现 1 个 `u-fp-opener`，没有 `winter-contest-banner`、`.grid`、`.newsbox`、旧中文新闻；首页 26 个 `<img>` 全部为 GitHub Pages 本地图；仅保留字体外部依赖。
+- 顶栏/侧栏已迁回旧 615 中文内容；`/start` 上英文 `About`/`Community`/`Resources`/`Getting Started` 等旧英文导航已消失，`#top-bar`/`#side-bar` 显示旧中文菜单。
+- 旧导航链接到的站内目标页中，只有故事页带页面级内联 CSS，已迁移；其余页面现已在新主题下（部分页面有内容级 inline `style`）。旧首页的 6 个 `fragment:front-page-*` 仍为新版式英文内容；旧中文源码保留在各页 HTML 注释里，如需迁回旧首页中文内容需另行确认。
 
 ### 关于动态列表
 
