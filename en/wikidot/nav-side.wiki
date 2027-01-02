@@ -1,0 +1,185 @@
+[[div class="side-block media" style="padding: 10px 0;"]]
+[[=]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/social-facebook.png link="https://www.facebook.com/scpfoundation" alt="Facebook"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-twitter.png link="https://twitter.com/scpwiki" alt="Twitter"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-reddit.png link="https://www.reddit.com/r/SCP" alt="Reddit"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-instagram.png link="https://www.instagram.com/scpfoundationwiki" alt="Instagram"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-bluesky.png link="https://bsky.app/profile/scpwiki.com" alt="Bluesky"]][[image https://crs2700.github.io/sanzhangxuan/en/assets/social-discord.png link="https://discord.com/invite/scp" alt="Discord"]]
+[[/=]]
+[[/div]]
+
+~~~~
+
+[[div class="side-block resources"]]
+
+[[div class="heading"]]
+Getting Started
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/guide-for-newcomers|Guide for Newcomers]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/system:join|Join the Site]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/contribute|Contribute]]] | [[[https://scp-wiki.wikidot.com/faq|FAQ]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/universe-hub|Universe Hub]]]
+[[/div]]
+
+[[/div]]
+
+~~~~
+
+[[div class="side-block"]]
+
+[[div_ class="menu-item"]]
+[/ Main] | [[[https://scp-wiki.wikidot.com/forum:start|Forum]]]
+[[/div]]
+
+[[div class="heading"]]
+SCP by Series
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/scp-series|I]]] | [[[https://scp-wiki.wikidot.com/scp-series-2|II]]] | [[[https://scp-wiki.wikidot.com/scp-series-3|III]]] | [[[https://scp-wiki.wikidot.com/scp-series-4|IV]]] | [[[https://scp-wiki.wikidot.com/scp-series-5|V]]]
+[[/div]]
+[[div_ class="menu-item"]]
+ [[[https://scp-wiki.wikidot.com/scp-series-6|VI]]] | [[[https://scp-wiki.wikidot.com/scp-series-7|VII]]] | [[[https://scp-wiki.wikidot.com/scp-series-8|VIII]]] | [[[https://scp-wiki.wikidot.com/scp-series-9|IX]]] | [[[https://scp-wiki.wikidot.com/scp-series-10|X]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/lost-scp-series|Lost Series]]]
+[[/div]]
+
+[[div class="heading"]]
+Other SCP
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/scp-ex|Explained]]] | [[[https://scp-wiki.wikidot.com/joke-scps|Joke]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/scp-international|International]]]
+[[/div]]
+
+[[div class="heading"]]
+Feed
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/new-pages-feed|New Pages]]]
+[[/div]]
+
+[[div_ class="menu-item small"]]
+[[[https://scp-wiki.wikidot.com/shortest-pages-this-month|Shortest]]] | [[[https://scp-wiki.wikidot.com/top-rated-pages-this-month|Top Rated]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/system:recent-changes|Recent Changes]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/forum:recent-posts|New Forum Posts]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/lowest-rated-pages|Lowest Rated Pages]]]
+[[/div]]
+
+[[div class="heading"]]
+Stories
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/foundation-tales|Tales Hub]]] | [[[https://scp-wiki.wikidot.com/series-archive|Series]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/groups-of-interest|Groups of Interest]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/goi-formats|GoI Formats]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/canon-hub|Canon Hub]]]
+[[/div]]
+
+[[div class="heading"]]
+Discovery
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/artwork-hub|Artwork Hub]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/curated-lists|Curated Lists]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/curated-tale-series|Curated Tale Series]]]
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/tag-search|Tag Search]]]
+[[/div]]
+
+[[div class="heading"]]
+Random
+[[/div]]
+
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/random:random-scp|SCP]]] | [[[https://scp-wiki.wikidot.com/random:random-tale|Tale]]] | [[[https://scp-wiki.wikidot.com/random:random-goi-format|GOI]]] | [[[https://scp-wiki.wikidot.com/random:random-art|Art]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/random:random-page|Random Page]]]
+[[/div]]
+[[div_ class="menu-item"]]
+[[[https://scp-wiki.wikidot.com/random-search|Advanced Random Search]]]
+[[/div]]
+
+[[/div]]
+
+[[a href="##" class="close-menu"]]
+[[image https://crs2700.github.io/sanzhangxuan/en/assets/black.png style="z-index:-1; opacity: 0.3;"]]
+[[/a]]
+
+[[module CSS]]
+iframe.scpnet-interwiki-frame { height: 0; }
+
+/* Forcibly change name of AHT banned user. */
+a[href*="user:info/adminbright"] {
+  font-size: 0;
+}
+ 
+a[href*="user:info/adminbright"]::before {
+    content: 'TheDuckMan';
+    font-size: .95rem;
+}
+ 
+a[href*="user:info/adminbright"]:nth-child(1) img {
+  display: none
+}
+ 
+a[href*="user:info/adminbright"]:nth-child(1)::before {
+  content: "";
+  width: 16px;
+  height: 16px;
+  background-image: url(https://crs2700.github.io/sanzhangxuan/en/assets/default_avatar.png), url(https://crs2700.github.io/sanzhangxuan/en/assets/karmabar.png);
+  display: inline-block;
+  background-size: contain;
+  vertical-align: -0.3em;
+  padding: 1px 9px 1px 8px;
+  background-repeat: no-repeat;
+  background-position-x: 8px, 0;
+}
+[[/module]]
+
+[!-- interwiki include omitted on test site --]
+
+[!-- interwiki-style include omitted on test site --]

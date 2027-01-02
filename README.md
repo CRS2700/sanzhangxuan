@@ -58,3 +58,16 @@ CSS 内字体/背景使用 `../fonts/`、`../images/` 相对路径，在 GitHub 
 - 字体文件授权见 `fonts/README.md`；主题部分沿用 Sigma 的 CC BY-SA 3.0。
 
 - **上下镜像交替（第 26 节，2027-01-02 确认）**：新增 `images/xuanzhi-mirror-paper.png`（1920×1080，原宣纸图的垂直翻转）。`body` 平铺原图，`body::after` 叠加镜像图并用 `mask-image` 按每 100vh 交替显示（偶数带原图、奇数带镜像图）；接缝处两张图是同一行纹理，因此不跳变。桌面与手机均生效，带 `-webkit-` 前缀。
+
+---
+
+## 英文站当前系统本地化版（2027-01-03）
+
+`en/` 目录是新的“英文站 Sigma-10 + 英文首页模块 + 三丈宣皮肤”本地化版本：
+
+- 主题：`en/css/sanzhangxuan-en.css`（英文站当前 Sigma-10 基线 + 三丈宣覆盖层）
+- 首页模块：`en/css/front-page.css`（fp-statement / toggle-sidebar / u-fp / Wanderers / INT）
+- 资源：`en/assets/`；Wikidot 页面源码：`en/wikidot/`
+- 发布地址：`https://crs2700.github.io/sanzhangxuan/en/…`
+
+构建时 `build.sh` 会把 `en/` 复制到 `dist/en/`，并把 `fonts/`、`images/` 也复制到 `dist/en/` 下供 CSS 相对路径使用。使用方式与限制见 [en/README.md](en/README.md)。

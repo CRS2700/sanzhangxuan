@@ -1,0 +1,13 @@
+[[module CSS]]
+@import url("https://crs2700.github.io/sanzhangxuan/en/css/front-page.css?v=20270103-en1");
+[[/module]]
+
+[[=]]
+**三丈宣 × 英文站系统本地化测试**
+[[/=]]
+
+本页原为旧版 Sigma-9/旧首页冲突测试页，旧内容与旧主题引用已移除。
+
+新版请查看：[/ 主页]（英文站当前首页结构 + 三丈宣皮肤 + 本地化资源）。
+
+主题页：[/component:theme 主题 CSS]；导航：[/nav:top 顶栏]、[/nav:side 侧栏]。

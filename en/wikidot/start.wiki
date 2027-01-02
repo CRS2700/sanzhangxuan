@@ -1,0 +1,476 @@
+[[module CSS]]
+@import url("https://crs2700.github.io/sanzhangxuan/en/css/front-page.css?v=20270103-en1");
+[[/module]]
+
+[!-- 三丈宣 · 英文站当前首页（2027-01-03 快照） · 本地化版 --]
+[!-- 结构与内容来自英文站 main 渲染结果；资源已迁至 GitHub Pages，待英文 fragment 原始源码到位后可替换为原生 include 结构。 --]
+[[html]]
+<img src="https://crs2700.github.io/sanzhangxuan/en/assets/logo_250.png" height="0" width="0" alt="logo_250.png" class="image" />
+
+
+<div class="fp-statement"><a class="core-link survey-link slider" href="https://scpwiki.com/statement-on-neon-film"><span class="i-icon">Info</span><span class="i-text">⟪ <span style="text-decoration: underline;">Statement regarding the announced NEON SCP film</span> ⟫</span></a></div>
+<div class="fp-statement"><a class="core-link survey-link slider" href="https://scpwiki.com/statement-on-vhs-film"><span class="i-icon">Info</span><span class="i-text">⟪ <span style="text-decoration: underline;">Statement regarding the announced <em>V/H/S: SCP</em> film</span> ⟫</span></a></div>
+
+
+
+
+
+<div id="u-fp-opener">
+<div class="opener-main">
+<div class="masthead-wrapper">
+<div class="masthead" style="--_bg: var(--light); --_img: url('https://crs2700.github.io/sanzhangxuan/en/assets/masthead-scp_trans.png')">
+<div class="line pre">WARNING: THE FOUNDATION DATABASE IS</div>
+<div class="line middle">CLASSIFIED</div>
+<div class="line post">UNAUTHORIZED PERSONNEL WILL BE TRACKED, LOCATED, AND DETAINED</div>
+</div>
+<div class="bq">
+<p>The <strong>SCP Foundation</strong> is a clandestine organization dedicated to containing dangerous and incomprehensible horrors, keeping them safely from the light of day — or so goes their mission statement.</p>
+<p>Do you wish to peer beyond the Veil? <a href="javascript:;">— The last daughter of Clockwork</a></p>
+</div>
+</div>
+<div class="primer link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/about-the-scp-foundation">About the SCP Foundation</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/universe-hub">Explore the Universe</a><br />
+<a class="core-link clip slider discord" href="https://discord.com/invite/scp">Discord</a></div>
+</div>
+<div class="opener-side low-weight">
+<div>
+<h2><span>Get Started</span></h2>
+<p>Check out our <strong><a href="https://scp-wiki.wikidot.com/guide-for-newcomers">Guide For Newcomers</a></strong>. For additional questions, see <a href="https://scp-wiki.wikidot.com/faq">Frequently Asked Questions</a>.</p>
+</div>
+<div>
+<h2><span>Join the Wiki</span></h2>
+<p>Read the <a href="https://scp-wiki.wikidot.com/site-rules">Site Rules</a> and <a href="https://scp-wiki.wikidot.com/required-reading-hub">Required Reading</a>, then apply for <strong><a href="https://scp-wiki.wikidot.com/join">site membership</a></strong>.</p>
+</div>
+</div>
+</div>
+<div id="u-fp-features">
+<div class="section-head">
+<h2 id="toc0"><span>Features</span></h2>
+<div class="dropdown"><a href="javascript:;">How are Features selected?</a>
+<div class="dropdown-content">
+<p><em>Features</em> are picked every month by <strong><a href="https://scp-wiki.wikidot.com/forum/c-89000/help:ideas-critique">Flight Teams</a></strong>, which any users looking to improve their critique skills may sign up to be an <strong>officer</strong> for.</p>
+<p><em>Reviewer's Spotlight</em> is picked by a reviewer nominated for their critiquing activities on the wiki or in official spaces.</p>
+<p>Features may also be used as prizes for <a href="https://scp-wiki.wikidot.com/contest-archive">Contest</a> winners.</p>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-scp-archive-iii">Past SCP Features</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-tale-archive-ii">Past Tale Features</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/featured-goi-format-archive-ii">Past GoI Format Features</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/reviewers-spotlight-archive-iii">Past Reviewer's Spotlights</a></div>
+<div class="link-container" style="padding-block: .675rem;"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/artist-showcase-archive">Past Artist Showcases</a></div>
+</div>
+</div>
+</div>
+<div class="featured-articles quad-dis">
+<div class="box feature1box">
+<div class="title">
+<p>Featured SCP</p>
+</div>
+<div class="feature">
+<div class="feature-article">
+<h2 id="toc1"><span><a href="https://scp-wiki.wikidot.com/scp-l830">SCP-L830: A Fun Day at the Beach</a></span></h2>
+<span class="feature-subtitle">by CaptainCape</span></div>
+<div class="feature-blurb">
+<p>SCP-L830 is a substance visually and chemically identical to sand. Its sole distinguishing characteristic consists of its potent but extremely short-range psionic waves.</p>
+</div>
+<div class="feature-select">Selected by Staff</div>
+</div>
+</div>
+<div class="box feature2box">
+<div class="title">
+<p>Featured Tale</p>
+</div>
+<div class="feature">
+<div class="feature-article">
+<h2 id="toc2"><span><a href="https://scp-wiki.wikidot.com/i-work-the-night-shift-at-a-roadside-diner-ama">I work the night shift at a roadside diner, AMA.</a></span></h2>
+<span class="feature-subtitle">by UnstableStrafe</span></div>
+<div class="feature-blurb">
+<p>By the time Allie realized he'd given us around $160 in twenties, his car was gone.</p>
+</div>
+<div class="feature-select">Selected by Staff</div>
+</div>
+</div>
+<div class="box feature3box">
+<div class="title">
+<p>Featured GoI Format</p>
+</div>
+<div class="feature">
+<div class="feature-article">
+<h2 id="toc3"><span><a href="https://scp-wiki.wikidot.com/cci-49-2024">This Must Be The Place (Naive Melody)</a></span></h2>
+<span class="feature-subtitle">by boysaremacintown</span></div>
+<div class="feature-blurb">
+<p>To cause minimal disturbance, Clearwater Compliance Inc. conducted their audit during the tourist off-season, where we received a troubling prophecy.</p>
+</div>
+<div class="feature-select">Selected by Staff</div>
+</div>
+</div>
+<div class="box feature4box">
+<div class="title">
+<p>Reviewer's Spotlight</p>
+</div>
+<div class="feature">
+<div class="feature-article">
+<h2 id="toc4"><span><a href="https://scp-wiki.wikidot.com/scp-9479">SCP-9479: 9/11 Remembrance Day: Save Your Complex</a></span></h2>
+<span class="feature-subtitle">by popsioak</span></div>
+<div class="feature-blurb">
+<p>SITE-516 HAS RECONNECTED TO FOUNDATION INTRANET FOLLOWING TOTAL BLACKOUT FOR FIFTEEN DAYS.</p>
+</div>
+<div class="feature-select">Selected by badooga</div>
+</div>
+</div>
+</div>
+<div class="box art">
+<div class="box-link-container"><a href="https://scp-wiki.wikidot.com/artwork-hub">Artwork Hub</a></div>
+<div class="art-slider">
+<div class="art-slide s1" style="--artwork: url(https://crs2700.github.io/sanzhangxuan/en/assets/art-c-g-eye.gif)"></div>
+<div class="art-slide s2" style="--artwork: url(https://crs2700.github.io/sanzhangxuan/en/assets/art-saveassea-cat.png)"></div>
+<div class="art-slide s3" style="--artwork: url(https://crs2700.github.io/sanzhangxuan/en/assets/art-jerden-goi.png)"></div>
+<div class="art-slide s1re" style="--artwork: url(https://crs2700.github.io/sanzhangxuan/en/assets/art-c-g-eye.gif)"></div>
+</div>
+<div class="caption clip">
+<p><strong>Art Spotlight:</strong><br />
+c-g-eye, SaveAsSea, Jerden</p>
+</div>
+</div>
+<div class="site-news">
+<h2 id="toc5"><span>Site News</span></h2>
+<div class="placard"><a href="https://scp-wiki.wikidot.com/news">Latest Issue</a> of <em>Site News!</em></div>
+<div class="news-snippet">
+<h3 id="toc6"><span>December 1st</span></h3>
+<p>This month's site news features an interview with CreepyPasta Con winner TouchofMidas, a new creature feature, and a reminder for Art Exchange! Read it <a href="https://scpwiki.com/news-12-2026">here!</a></p>
+</div>
+</div>
+</div>
+<hr />
+<div id="u-fp-main">
+<div class="core-1 core-categories quad-dis">
+<div class="section-head">
+<h2 id="toc7"><span>Read</span></h2>
+</div>
+<div class="c-scp">
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/scp-hub">SCP Files</a></div>
+<p>The core documents of the SCP Foundation.</p>
+<blockquote>
+<p>Latest - <a href="https://scp-wiki.wikidot.com/scp-series-10">SCP Series 10</a>, <a href="https://scp-wiki.wikidot.com/lost-scp-series">Lost Series</a></p>
+</blockquote>
+</div>
+<div class="c-tale">
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/foundation-tales">Tales</a></div>
+<p>Stories and miscellanies outside the usual format.</p>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/series-archive">Series Hub</a></p>
+</blockquote>
+</div>
+<div class="c-goi">
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/goi-formats">GoI Formats</a></div>
+<p>Different perspectives on the world, through the lens of other anomalous groups.</p>
+<blockquote>
+<p>Explore <a href="https://scp-wiki.wikidot.com/groups-of-interest">Groups Of Interest</a></p>
+</blockquote>
+</div>
+<div class="c-art">
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/artwork-hub">Artworks</a></div>
+<p>Collected galleries of the strange and beautiful.</p>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/artist-directory">Artist Directory</a></p>
+</blockquote>
+</div>
+</div>
+<div class="core-2 core-categories quad-dis">
+<div class="section-head">
+<h2 id="toc8"><span>Discover</span></h2>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/canon-hub">Canons</a></div>
+<p>Focused slices of the universe with its own rules and settings, often drastically different than the ones you may be familiar with.</p>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/curated-lists">Curated Lists</a></div>
+<p>Curated selections of some of the best the site has to offer.</p>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/unofficial-scp-starter-picks">SCP Starter Picks</a>, <a href="https://scp-wiki.wikidot.com/curated-tale-series">Curated Tale Series</a></p>
+</blockquote>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/contest-archive">Contests</a></div>
+<p>Writing competitions, each with its own scope and theme.</p>
+<blockquote>
+<p>See <a href="https://scp-wiki.wikidot.com/event-calendar">Event Calendar</a></p>
+</blockquote>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/random:random-page">Random Page</a></div>
+<blockquote>
+<p>Random <a href="https://scp-wiki.wikidot.com/random:random-scp">SCP</a> | <a href="https://scp-wiki.wikidot.com/random:random-tale">Tale</a> | <a href="https://scp-wiki.wikidot.com/random:random-goi-format">GoI Format</a> | <a href="https://scp-wiki.wikidot.com/random:random-art">Artwork</a></p>
+</blockquote>
+</div>
+</div>
+<div class="more-categories new">
+<div class="section-head">
+<h2 id="toc9"><span>Newest Pages</span></h2>
+</div>
+<div class="list-pages-status list-pages-status-hidden" role="status" aria-live="polite" aria-atomic="true"></div><div class="list-pages-box" data-lp-id="lp-b99eeb0528b3f5da79feceb8" data-lp-key="p" data-lp-page="1403571722" data-lp-route="main" data-lp-generation="3042b2e4f5ece5780b6450fe57f477525187f287944e7ff90c297e32da7b202d">    
+
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/scp-9632">SCP-9632</a><span class="ago"><span class="odate time_1798863352 format_%25O" style="display: inline;">8 hours</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">Starch Tuber</span></span></div>
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/art:his-penit">His Penit</a><span class="ago"><span class="odate time_1798856600 format_%25O" style="display: inline;">10 hours</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">TouchOfMidas</span></span></div>
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/scp-l350">SCP-L350</a><span class="ago"><span class="odate time_1798850820 format_%25O" style="display: inline;">12 hours</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">Lakshi</span></span></div>
+
+    
+    
+    
+    </div>
+<div class="link-container"><a class="core-link clip slider" style="flex-basis: 100%" href="https://scp-wiki.wikidot.com/new-pages-feed">New Pages Feed</a></div>
+</div>
+<div class="more-categories hot">
+<div class="section-head">
+<h2 id="toc10"><span>Hot Pages</span></h2>
+</div>
+<div class="list-pages-box" data-lp-id="lp-a6c20df15099e96e5ab14fe9" data-lp-key="p" data-lp-page="1403571722" data-lp-route="main" data-lp-generation="3042b2e4f5ece5780b6450fe57f477525187f287944e7ff90c297e32da7b202d">    
+
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/scp-9489">SCP-9489</a><span class="ago"><span class="odate time_1797441146 format_%25O" style="display: inline;">16 days</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">Calibold</span></span></div>
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/scp-l267">SCP-L267</a><span class="ago"><span class="odate time_1796917635 format_%25O" style="display: inline;">22 days</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">Uncle Nicolini</span></span></div>
+<div class="new-index"><a href="https://scp-wiki.wikidot.com/scp-9631">SCP-9631</a><span class="ago"><span class="odate time_1796318289 format_%25O" style="display: inline;">29 days</span> ago</span><span class="author">by <span style="white-space: pre-wrap;">Elenee FishTruck</span></span></div>
+
+    
+    
+    
+    </div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/shortest-pages-this-month">Shortest This Month</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/top-rated-pages-this-month">Top Rated This Month</a></div>
+</div>
+</div>
+<hr />
+<div id="u-fp-gateway">
+<div class="contribute core-categories quad-dis">
+<div class="section-head">
+<h2 id="toc11"><span>Contribute</span></h2>
+</div>
+<div>
+<h3 id="toc12"><span><a href="https://scp-wiki.wikidot.com/guide-for-reading">As a Reader</a></span></h3>
+<blockquote>
+<p>Vote and leave a comment to let the authors know your thoughts!</p>
+</blockquote>
+</div>
+<div>
+<h3 id="toc13"><span><a href="https://scp-wiki.wikidot.com/forum/t-9804362/">As a Reviewer</a></span></h3>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/discord-critique-flights-guide">Discord Critique Flights Guide</a></p>
+</blockquote>
+</div>
+<div>
+<h3 id="toc14"><span><a href="https://scp-wiki.wikidot.com/guide-for-writing">As a Writer</a></span></h3>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/authors-pages">Authors' Pages</a></p>
+</blockquote>
+</div>
+<div>
+<h3 id="toc15"><span><a href="https://scp-wiki.wikidot.com/how-to-post-your-art-to-the-scp-wiki">As an Artist</a></span></h3>
+<blockquote>
+<p>See also: <a href="https://scp-wiki.wikidot.com/art-tagging-guide">Art Tagging Guide</a></p>
+</blockquote>
+</div>
+</div>
+<div class="informati">
+<div class="section-head">
+<h2 id="toc16"><span>Other</span></h2>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/guide-hub">Guides</a><br />
+<a class="core-link clip slider" href="https://scp-wiki.wikidot.com/essay-resource-hub">Essays &amp; Resources</a></div>
+<p>Info from staff and user-written resources by the community.</p>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/hub-hub">List of Hubs</a></div>
+<p>Groupings of pages with similar aspects.</p>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-wiki.wikidot.com/licensing-guide">Licensing</a></div>
+<p>How the Wiki, its content and derivative materials are licensed.</p>
+</div>
+<div>
+<div class="link-container"><a class="core-link clip slider" href="https://scp-sandbox-3.wikidot.com/">Sandbox</a></div>
+<p>Where to start drafting and test syntaxes.</p>
+</div>
+</div>
+</div>
+<hr />
+<div id="u-fp-sisters">
+<div class="section-head">
+<h2 id="toc17"><span>Sister Sites</span></h2>
+</div>
+<div class="wl-int-lesbians">
+
+
+<div class="library-container">
+<div class="library {$extra-class}"><a href="https://wandererslibrary.com/">Wanderers' Library</a>
+<div class="wl-image"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/wl_logo.png" alt="wl_logo.png" class="image" /></div>
+<div class="wl-headers">
+<div class="fake-h4">Official Sister Site</div>
+<div class="fake-h2">↬ The Wanderer's Library ↫</div>
+</div>
+<div class="wl-text">The Wanderer's Library features the endless fantastical stories contained within the Library, home to the Serpents Hand and readers of all shapes and sizes. Stories should inspire Wonder - a sense that there is a larger world beyond the one we know.</div>
+</div>
+</div>
+<div class="INT-box">
+<div class="INT-content-wrapper"><a href="https://scp-int.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-int-full-400.png" alt="scp-logo-int-full-400.png" class="image" /></a>
+<div class="INT-content">
+<h3 id="toc18"><span>Collaboration Across the World</span></h3>
+<h3 id="toc19"><span><a href="https://scp-int.wikidot.com/">International Translation Archive</a></span></h3>
+<p>The International Translation Archive contains SCPs, Tales, and other articles translated into English - from the various branches of the SCP Foundation writing original work in their own languages.</p>
+</div>
+</div>
+<div class="collapsible-block">
+<div class="collapsible-block-folded"><a class="collapsible-block-link" href="javascript:;">Show Branches of the SCP Foundation</a></div>
+<div class="collapsible-block-unfolded" style="display:none">
+<div class="collapsible-block-unfolded-link"><a class="collapsible-block-link" href="javascript:;">Branches of the SCP Foundation</a></div>
+<div class="collapsible-block-content">
+<div class="c_international-body">
+<div class="c_international-box"><a href="https://scpfoundation.net/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ru-new.png" alt="scp-logo-ru-new.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scpfoundation.net/">Фонд SCP</a><br />
+<em>Russian</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scpko.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ko-400.png" alt="scp-logo-ko-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scpko.wikidot.com/">SCP 재단</a><br />
+<em>Korean</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-wiki-cn.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cn-400.png" alt="scp-logo-cn-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-wiki-cn.wikidot.com/">SCP基金会</a><br />
+<em>Chinese</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://fondationscp.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-fr-400.png" alt="scp-logo-fr-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://fondationscp.wikidot.com/">Fondation SCP</a><br />
+<em>French</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-pl.wikidot.com/main"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pl-400.png" alt="scp-logo-pl-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-pl.wikidot.com/main">Fundacja SCP</a><br />
+<em>Polish</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://lafundacionscp.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-es-400.png" alt="scp-logo-es-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://lafundacionscp.wikidot.com/">La Fundación SCP</a><br />
+<em>Spanish</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-th.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-th-400.png" alt="scp-logo-th-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-th.wikidot.com/">สถาบัน SCP</a><br />
+<em>Thai</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-jp.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-jp-400.png" alt="scp-logo-jp-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-jp.wikidot.com/">SCP財団</a><br />
+<em>Japanese</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-wiki-de.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-dach-400.png" alt="scp-logo-dach-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-wiki-de.wikidot.com/">SCP auf Deutsch</a><br />
+<em>German</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://fondazionescp.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-it-400.png" alt="scp-logo-it-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://fondazionescp.wikidot.com/">Fondazione SCP</a><br />
+<em>Italian</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-ukrainian.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-ua-400.png" alt="scp-logo-ua-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-ukrainian.wikidot.com/">Фонд SCP</a><br />
+<em>Ukrainian</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-pt-br.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-pt-400.png" alt="scp-logo-pt-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-pt-br.wikidot.com/">Fundação SCP</a><br />
+<em>Portuguese</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-cs.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-cs-400.png" alt="scp-logo-cs-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-cs.wikidot.com/">SCP Nadace</a><br />
+<em>Czech</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-zh-tr.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-zh-400.png" alt="scp-logo-zh-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-zh-tr.wikidot.com/">SCP基金會</a><br />
+<em>Traditional Chinese</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-vn.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-vn-400.png" alt="scp-logo-vn-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-vn.wikidot.com/">Tổ Chức SCP</a><br />
+<em>Vietnamese</em></p>
+</div>
+</div>
+<div class="c_international-box"><a href="https://scp-id.wikidot.com/"><img src="https://crs2700.github.io/sanzhangxuan/en/assets/scp-logo-id-400.png" alt="scp-logo-id-400.png" class="image" /></a>
+<div class="c_international-text">
+<p><a href="https://scp-id.wikidot.com/">Yayasan SCP</a><br />
+<em>Indonesian</em></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+
+</div>
+</div>
+<div style="text-align: center;">
+<div class="licensebox">
+<div class="collapsible-block">
+<div class="collapsible-block-folded"><a class="collapsible-block-link" href="javascript:;">‡ Licensing / Citation</a></div>
+<div class="collapsible-block-unfolded" style="display:none">
+<div class="collapsible-block-unfolded-link"><a class="collapsible-block-link" href="javascript:;">‡ Hide Licensing / Citation</a></div>
+<div class="collapsible-block-content">
+<p>Cite this page as:</p>
+<div class="list-pages-box" data-lp-id="lp-66bbe509aa712c2974aab53d" data-lp-key="p" data-lp-page="1403571722" data-lp-route="main" data-lp-generation="3042b2e4f5ece5780b6450fe57f477525187f287944e7ff90c297e32da7b202d">    <div class="list-pages-item">
+
+
+<blockquote>
+<p>"<a href="https://scp-wiki.wikidot.com/main" class="active">Main</a>" by The SCP Foundation Wiki, from the <a href="https://scpwiki.com/">SCP Wiki</a>. Source: <a href="https://scpwiki.com/main">https://scpwiki.com/main</a>. Licensed under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA</a>.</p>
+</blockquote>
+</div>
+    
+    
+    
+    </div>
+<p>For information on how to use this component, see the <a href="https://scp-wiki.wikidot.com/component:license-box">License Box component</a>. To read about licensing policy, see the <a href="https://scp-wiki.wikidot.com/licensing-guide">Licensing Guide</a>.</p>
+<div style="text-align: left;">
+<blockquote>
+<p><strong>Name:</strong> Sigma-10 CSS Theme<br />
+<strong>Maintainer:</strong> Technical Team<br />
+<strong>License:</strong> CC BY-SA 3.0<br />
+<strong>Source Link:</strong> <a href="https://scp-wiki.wikidot.com/theme:site">Site Theme</a><br />
+<strong>Additional Notes:</strong> Based on</p>
+<hr />
+<p><strong>Name:</strong> Sigma-9 CSS Theme<br />
+<strong>Author:</strong> <span class="printuser avatarhover"><a href="https://www.wikidot.com/user:info/aelanna" onclick="WIKIDOT.page.listeners.userInfo(334454); return false;"><img class="small" src="https://crs2700.github.io/sanzhangxuan/en/assets/avatar-aelanna.png" alt="Aelanna" style="background-image:url(https://crs2700.github.io/sanzhangxuan/en/assets/karmabar.png)" /></a><a href="https://www.wikidot.com/user:info/aelanna" onclick="WIKIDOT.page.listeners.userInfo(334454); return false;">Aelanna</a></span><br />
+<strong>License:</strong> CC BY-SA 3.0<br />
+<strong>Source Link:</strong> <a href="https://scp-wiki.wikidot.com/component:theme">Site Theme (Legacy Redirect)</a></p>
+</blockquote>
+<blockquote>
+<p><strong>Name:</strong> header-logo.svg, body_bg.svg<br />
+<strong>Author:</strong> <span class="printuser avatarhover"><a href="https://www.wikidot.com/user:info/dr-grom" onclick="WIKIDOT.page.listeners.userInfo(2026083); return false;"><img class="small" src="https://crs2700.github.io/sanzhangxuan/en/assets/avatar-dr-grom.png" alt="Dr_Grom" style="background-image:url(https://crs2700.github.io/sanzhangxuan/en/assets/karmabar.png)" /></a><a href="https://www.wikidot.com/user:info/dr-grom" onclick="WIKIDOT.page.listeners.userInfo(2026083); return false;">Dr_Grom</a></span><br />
+<strong>License:</strong> CC BY-SA 3.0<br />
+<strong>Source Link:</strong> <a href="https://github.com/Grombald/Common-Theme">GitHub</a></p>
+</blockquote>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+[[/html]]
